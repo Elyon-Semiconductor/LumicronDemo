@@ -6,7 +6,7 @@ def mzi(
     x_sep: float,
     dL: float
 ):
-    c = lm.CELL()
+    c = lm.CELL("MZI_EXAMPLE")
     
     splitter = c.add(MMI1x2())
     combiner = c.add(MMI1x2())
@@ -42,5 +42,5 @@ if __name__ == "__main__":
 
     layout.view_layout()      # Physical layout in Layout workspace
     circuit.view_circuit()    # Read-only bound schematic ("Open Schematic" toast)
-    circuit.view_results() 
+    # circuit.view_results() 
     
