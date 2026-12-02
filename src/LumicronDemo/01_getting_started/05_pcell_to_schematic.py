@@ -42,5 +42,5 @@ if __name__ == "__main__":
 
     layout.view_layout()      # Physical layout in Layout workspace
     circuit.view_circuit()    # Read-only bound schematic ("Open Schematic" toast)
-    # circuit.view_results() 
+    # circuit.view_results()  # Un-comment this to run a circuit simulation and view results
     

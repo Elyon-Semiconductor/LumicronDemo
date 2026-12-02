@@ -1,24 +1,41 @@
 {
-  "environment_id": "lenv_b1880becd6f4f4038e1646da06866c3886d567b6ce212e4c4ba2772b66034786",
+  "environment_id": "lenv_0ccf10718feb1349d923a43f51580a1b7a2cca83e9824d80630bf6d92eaf42e0",
   "packages": [
     {
       "capabilities": {
         "components": "components.py",
         "technology": "technology.py"
       },
-      "content_digest": "161da7f41960d799704faa0fae3d9a6221fb428d5f4a14657187ebcf0b997963",
+      "content_digest": "ab803d2585f26d4c14b4657abf387a665b053a076a272d37bdbcc3a2d1ee95d9",
       "dependencies": [],
       "id": "lumicron.demo",
       "name": "Lumicron Demo PDK",
       "process": "lumicron.demo",
       "source": {
-        "locator": "../LumicronTester/Packages/DemoPDK",
+        "locator": "../Software_Dev/Lumicron2p0/LumicronDemo/pdk",
+        "type": "path"
+      },
+      "version": "0.1.0"
+    },
+    {
+      "capabilities": {
+        "validation": "rules.py"
+      },
+      "content_digest": "68922cb8154a7d697e149e4f78152ac4edfb0381f1e6f415a512a913f7974c3f",
+      "dependencies": [
+        "lumicron.demo"
+      ],
+      "id": "lumicron.demo.validation",
+      "name": "Lumicron Demo Validation",
+      "process": "lumicron.demo",
+      "source": {
+        "locator": "../Software_Dev/Lumicron2p0/LumicronDemo/validation",
         "type": "path"
       },
       "version": "0.1.0"
     }
   ],
   "project_id": "9a9ba01f-34ad-41d3-80c7-e7a983310f25",
-  "requirements_digest": "183a3b8fee8a15315a0f5a2bb9f22c9489df86d9e88eeff0253bca86025fc080",
+  "requirements_digest": "2fafd2d00d0678b26ff23368e9d7ee9a029f6f53b113a7ad7147826032709c2d",
   "schema": 1
 }

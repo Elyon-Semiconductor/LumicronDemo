@@ -6,5 +6,6 @@ name = "LumicronDemo"
 
 [dependencies]
 
-[dependencies."lumicron.demo"]
-path = "../LumicronTester/Packages/DemoPDK"
+[dependencies."lumicron.demo.validation"]
+path = "../Software_Dev/Lumicron2p0/LumicronDemo/validation"
+version = "0.1.0"
