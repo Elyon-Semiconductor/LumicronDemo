@@ -106,5 +106,5 @@ def composite_bundle(n_tapers: int):
     return c
     
 if __name__ == "__main__":
-    composite_bundle(n_tapers = 8)
+    composite_bundle(n_tapers = 8).view_sketch()
     

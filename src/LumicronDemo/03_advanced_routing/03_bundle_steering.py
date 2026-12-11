@@ -53,7 +53,7 @@ def bundle_steering(n_tapers: int):
     return c
     
 if __name__ == "__main__":
-    bundle_steering(n_tapers = 8)
+    bundle_steering(n_tapers = 8).view_sketch()
     
 
     

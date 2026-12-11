@@ -92,4 +92,4 @@ if __name__ == "__main__":
     # Run one example at a time.
     # single_jog_bundle(n_tapers=8)
     # nested_jog_bundle(n_tapers=8)
-    vertical_jog_bundle(n_tapers=8)
+    vertical_jog_bundle(n_tapers=8).view_sketch()

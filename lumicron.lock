@@ -1,12 +1,12 @@
 {
-  "environment_id": "lenv_0ccf10718feb1349d923a43f51580a1b7a2cca83e9824d80630bf6d92eaf42e0",
+  "environment_id": "lenv_df9db46a67fc096f93ad66b8a3fb701971e7684ad089be0d62c2d344d77e1e3f",
   "packages": [
     {
       "capabilities": {
         "components": "components.py",
         "technology": "technology.py"
       },
-      "content_digest": "ab803d2585f26d4c14b4657abf387a665b053a076a272d37bdbcc3a2d1ee95d9",
+      "content_digest": "869ebd786ba9044c6806dc5ad9f5bf34aecbaccec15698df647cbd078fa3830a",
       "dependencies": [],
       "id": "lumicron.demo",
       "name": "Lumicron Demo PDK",

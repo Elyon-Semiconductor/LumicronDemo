@@ -67,7 +67,7 @@ def tapered_bundle(n_tapers: int):
     return c
     
 if __name__ == "__main__":
-    tapered_bundle(n_tapers = 8)
+    tapered_bundle(n_tapers = 8).view_sketch()
     
 
     

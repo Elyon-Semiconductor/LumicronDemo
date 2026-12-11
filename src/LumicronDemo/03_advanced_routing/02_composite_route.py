@@ -28,4 +28,5 @@ def composite_route():
     return c
     
 if __name__ == "__main__":
-    composite_route()
+    composite_route().view_sketch()
+    

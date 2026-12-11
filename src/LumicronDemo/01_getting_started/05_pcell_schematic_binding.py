@@ -41,6 +41,7 @@ if __name__ == "__main__":
     circuit = mzi_circuit(layout)
 
     layout.view_layout()      # Physical layout in Layout workspace
+    layout.view_sketch()
     circuit.view_circuit()    # Read-only bound schematic ("Open Schematic" toast)
     # circuit.view_results()  # Un-comment this to run a circuit simulation and view results
     
