@@ -7,5 +7,7 @@ name = "LumicronDemo"
 [dependencies]
 
 [dependencies."lumicron.demo.validation"]
-path = "../Software_Dev/Lumicron2p0/LumicronDemo/validation"
+git = "https://github.com/Elyon-Semiconductor/LumicronDemoPDK.git"
+ref = "main"
+subdir = "validation"
 version = "0.1.0"

@@ -1,0 +1,535 @@
+{
+  "cells": [
+    {
+      "connectedPorts": [],
+      "customData": {
+        "lumicron.package_origin": {
+          "content_digest": "869ebd786ba9044c6806dc5ad9f5bf34aecbaccec15698df647cbd078fa3830a",
+          "environment_id": "lenv_93f39637e35451951a3c99f973c91ba3db9197e10847476f2340b06bc4d2337e",
+          "id": "lumicron.demo",
+          "name": "Lumicron Demo PDK",
+          "process": {
+            "content_digest": "869ebd786ba9044c6806dc5ad9f5bf34aecbaccec15698df647cbd078fa3830a",
+            "id": "lumicron.demo",
+            "name": "Lumicron Demo PDK",
+            "version": "0.1.0"
+          },
+          "revision": "00a985f4dbf72e4ceb10988ccc6b3f383ad155c4",
+          "source": "components.py",
+          "version": "0.1.0"
+        }
+      },
+      "id": "lmc_0a0c201d4644597d6827e22c",
+      "joins": [],
+      "name": "RingBus_e85ea5722ec3",
+      "objects": [
+        {
+          "elementIndex": 0,
+          "id": "lai_16bcf93560584e3397399953c94924d3",
+          "kind": "flexroute",
+          "layer": {
+            "datatype": 0,
+            "layer": 1
+          },
+          "route": {
+            "authoredCenterlineMicrons": [
+              [
+                -20.0,
+                0.0
+              ],
+              [
+                20.0,
+                0.0
+              ]
+            ],
+            "bendDecompositionConfidence": "high",
+            "bendDecompositionMethod": "analytic-circular-tangent-trims-with-rendered-residual",
+            "bendLengthMicrons": 0.0,
+            "bendP": 0.5,
+            "bendType": "circular",
+            "declaredBendRadiusMicrons": 10.0,
+            "lengthMethod": "gdstk-rendered-spine",
+            "lengthMicrons": 40.0,
+            "maximumRealizedBendRadiusMicrons": null,
+            "minimumRealizedBendRadiusMicrons": null,
+            "offsetMicrons": 0.0,
+            "realizedBendRadiusMethod": "not-applicable-no-bends",
+            "renderedCenterlineMicrons": [
+              [
+                -20.0,
+                0.0
+              ],
+              [
+                20.0,
+                0.0
+              ]
+            ],
+            "straightLengthMicrons": 40.0,
+            "toleranceMicrons": 0.001,
+            "widthEndMicrons": null,
+            "widthMicrons": 0.5
+          },
+          "semanticRoute": {
+            "groupId": "lra_1c7a3da5dfb14394584088e9",
+            "name": "RingBus",
+            "profileName": "strip",
+            "role": "primary-centerline-section",
+            "routeKind": "waveguide",
+            "sectionIndex": 0,
+            "selectable": false,
+            "strokeIndex": 0
+          },
+          "shapeIds": [
+            "lms_938baccd74eed385721b3676"
+          ],
+          "shapes": [
+            {
+              "emissionIndex": 0,
+              "id": "lms_938baccd74eed385721b3676",
+              "kind": "polygon"
+            }
+          ]
+        },
+        {
+          "elementIndex": 1,
+          "id": "lai_c420734cc997e050379236ac",
+          "kind": "polygon",
+          "layer": {
+            "datatype": 0,
+            "layer": 1
+          },
+          "shapeIds": [
+            "lms_6afc28988992798abadd5b7b"
+          ],
+          "shapes": [
+            {
+              "emissionIndex": 0,
+              "id": "lms_6afc28988992798abadd5b7b",
+              "kind": "polygon"
+            }
+          ],
+          "sourceLocation": {
+            "file": ".lumicron/packages/git/92a423954c3c7c3e64de6a09d7f83b611b8df0866c3a60e26897462390dd4b9d/00a985f4dbf72e4ceb10988ccc6b3f383ad155c4/pdk/components.py",
+            "function": "RingBus",
+            "line": 293
+          }
+        }
+      ],
+      "pcell": {
+        "definitionID": "e85ea5722ec332fd9d1c598fbd4a4ee38c9c03b011c2b9281139f8be15990b4d",
+        "function": "RingBus",
+        "module": "_lumicron_package_a5e2d27dccef7345b36d3d09.components",
+        "parameters": [
+          {
+            "encoding": "json",
+            "name": "radius",
+            "value": 15.0
+          },
+          {
+            "encoding": "json",
+            "name": "gap",
+            "value": 0.25
+          },
+          {
+            "encoding": "json",
+            "name": "coupling",
+            "value": 0.1
+          }
+        ]
+      },
+      "ports": [
+        {
+          "directionDegrees": 180.0,
+          "id": "lmp_a4cc2bca2f05f39c1802ef63",
+          "layer": {
+            "datatype": 0,
+            "layer": 1
+          },
+          "name": "i1",
+          "portType": "optical",
+          "positionMicrons": [
+            -20.0,
+            0.0
+          ],
+          "routeProfile": "strip",
+          "widthMicrons": 0.5
+        },
+        {
+          "directionDegrees": 0.0,
+          "id": "lmp_3a0436fb46b2b3101054ca24",
+          "layer": {
+            "datatype": 0,
+            "layer": 1
+          },
+          "name": "o1",
+          "portType": "optical",
+          "positionMicrons": [
+            20.0,
+            0.0
+          ],
+          "routeProfile": "strip",
+          "widthMicrons": 0.5
+        }
+      ],
+      "routes": [
+        {
+          "auxiliaryObjects": [],
+          "id": "lra_1c7a3da5dfb14394584088e9",
+          "kind": "waveguide",
+          "name": "RingBus",
+          "objectIds": [
+            "lai_16bcf93560584e3397399953c94924d3"
+          ],
+          "primaryCenterline": {
+            "bendDecompositionConfidence": "high",
+            "bendDecompositionMethod": "sum-section-decompositions",
+            "bendLengthMicrons": 0.0,
+            "coverage": "complete",
+            "declaredBendRadiiMicrons": [
+              10.0
+            ],
+            "declaredBendRadiusMicrons": 10.0,
+            "lengthMethod": "sum-rendered-primary-sections",
+            "lengthMicrons": 40.0,
+            "maximumRealizedBendRadiusMicrons": null,
+            "minimumRealizedBendRadiusMicrons": null,
+            "realizedBendRadiusMethod": "partial-or-not-computed",
+            "role": "primary",
+            "sectionCount": 1,
+            "sections": [
+              {
+                "authoredCenterlineMicrons": [
+                  [
+                    -20.0,
+                    0.0
+                  ],
+                  [
+                    20.0,
+                    0.0
+                  ]
+                ],
+                "bendDecompositionConfidence": "high",
+                "bendDecompositionMethod": "analytic-circular-tangent-trims-with-rendered-residual",
+                "bendLengthMicrons": 0.0,
+                "bendP": 0.5,
+                "bendType": "circular",
+                "declaredBendRadiusMicrons": 10.0,
+                "lengthMethod": "gdstk-rendered-spine",
+                "lengthMicrons": 40.0,
+                "maximumRealizedBendRadiusMicrons": null,
+                "minimumRealizedBendRadiusMicrons": null,
+                "objectId": "lai_16bcf93560584e3397399953c94924d3",
+                "offsetMicrons": 0.0,
+                "physicalRole": "primary-centerline-section",
+                "realizedBendRadiusMethod": "not-applicable-no-bends",
+                "renderedCenterlineMicrons": [
+                  [
+                    -20.0,
+                    0.0
+                  ],
+                  [
+                    20.0,
+                    0.0
+                  ]
+                ],
+                "role": "primary-centerline-section",
+                "sectionIndex": 0,
+                "shapeIds": [
+                  "lms_938baccd74eed385721b3676"
+                ],
+                "straightLengthMicrons": 40.0,
+                "toleranceMicrons": 0.001,
+                "widthEndMicrons": null,
+                "widthMicrons": 0.5
+              }
+            ],
+            "straightLengthMicrons": 40.0
+          },
+          "primaryObjectIds": [
+            "lai_16bcf93560584e3397399953c94924d3"
+          ],
+          "profileName": "strip",
+          "profileStrokes": [],
+          "selectable": true,
+          "shapeIds": [
+            "lms_938baccd74eed385721b3676"
+          ]
+        }
+      ]
+    },
+    {
+      "connectedPorts": [],
+      "customData": {
+        "lumicron.environment": {
+          "environment_id": "lenv_93f39637e35451951a3c99f973c91ba3db9197e10847476f2340b06bc4d2337e",
+          "packages": [
+            {
+              "content_digest": "869ebd786ba9044c6806dc5ad9f5bf34aecbaccec15698df647cbd078fa3830a",
+              "environment_id": "lenv_93f39637e35451951a3c99f973c91ba3db9197e10847476f2340b06bc4d2337e",
+              "id": "lumicron.demo",
+              "name": "Lumicron Demo PDK",
+              "process": {
+                "content_digest": "869ebd786ba9044c6806dc5ad9f5bf34aecbaccec15698df647cbd078fa3830a",
+                "id": "lumicron.demo",
+                "name": "Lumicron Demo PDK",
+                "version": "0.1.0"
+              },
+              "revision": "00a985f4dbf72e4ceb10988ccc6b3f383ad155c4",
+              "version": "0.1.0"
+            },
+            {
+              "content_digest": "68922cb8154a7d697e149e4f78152ac4edfb0381f1e6f415a512a913f7974c3f",
+              "environment_id": "lenv_93f39637e35451951a3c99f973c91ba3db9197e10847476f2340b06bc4d2337e",
+              "id": "lumicron.demo.validation",
+              "name": "Lumicron Demo Validation",
+              "process": {
+                "content_digest": "869ebd786ba9044c6806dc5ad9f5bf34aecbaccec15698df647cbd078fa3830a",
+                "id": "lumicron.demo",
+                "name": "Lumicron Demo PDK",
+                "version": "0.1.0"
+              },
+              "revision": "00a985f4dbf72e4ceb10988ccc6b3f383ad155c4",
+              "version": "0.1.0"
+            }
+          ],
+          "processes": [
+            {
+              "id": "lumicron.demo",
+              "layers": {
+                "BOX": {
+                  "color": "#A0BBC7",
+                  "datatype": 0,
+                  "display": {
+                    "border": {
+                      "opacity": 1.0,
+                      "style": "dotted",
+                      "width_px": 1.0
+                    },
+                    "fill_color": "#A0BBC7",
+                    "frame_color": "#A0BBC7",
+                    "opacity": 0.15,
+                    "pattern": "sparse_grid"
+                  },
+                  "layer": 100
+                },
+                "CLAD": {
+                  "color": "#C3CCD1",
+                  "datatype": 0,
+                  "display": {
+                    "border": {
+                      "dashes_px": [
+                        4.0,
+                        2.0,
+                        1.0,
+                        2.0
+                      ],
+                      "opacity": 1.0,
+                      "style": "custom",
+                      "width_px": 1.0
+                    },
+                    "fill_color": "#C3CCD1",
+                    "frame_color": "#C3CCD1",
+                    "opacity": 0.15,
+                    "pattern_rows": [
+                      "*.......",
+                      "........",
+                      "..*.....",
+                      "........",
+                      "....*...",
+                      "........",
+                      "......*.",
+                      "........"
+                    ]
+                  },
+                  "layer": 101
+                },
+                "CORE": {
+                  "color": "#397BB8",
+                  "datatype": 0,
+                  "display": {
+                    "border": {
+                      "opacity": 1.0,
+                      "style": "solid",
+                      "width_px": 1.0
+                    },
+                    "fill_color": "#397BB8",
+                    "frame_color": "#397BB8",
+                    "opacity": 0.4,
+                    "pattern": "sparse_dots"
+                  },
+                  "layer": 1,
+                  "min_radius": 10.0,
+                  "min_spacing": 0.1,
+                  "min_width": 0.08
+                },
+                "FLOORPLAN": {
+                  "color": "#7B858C",
+                  "datatype": 0,
+                  "display": {
+                    "border": {
+                      "opacity": 1.0,
+                      "style": "dashed",
+                      "width_px": 1.0
+                    },
+                    "fill_color": "#7B858C",
+                    "frame_color": "#7B858C",
+                    "opacity": 0.35,
+                    "pattern": "empty"
+                  },
+                  "layer": 90
+                },
+                "METAL": {
+                  "color": "#A68D39",
+                  "datatype": 0,
+                  "display": {
+                    "border": {
+                      "opacity": 1.0,
+                      "style": "solid",
+                      "width_px": 1.5
+                    },
+                    "fill_color": "#A68D39",
+                    "frame_color": "#A68D39",
+                    "opacity": 0.4,
+                    "pattern": "crosshatch"
+                  },
+                  "layer": 10,
+                  "min_spacing": 2.0,
+                  "min_width": 2.0
+                },
+                "NITRIDE": {
+                  "color": "#BA7149",
+                  "datatype": 0,
+                  "display": {
+                    "border": {
+                      "opacity": 1.0,
+                      "style": "solid",
+                      "width_px": 1.0
+                    },
+                    "fill_color": "#BA7149",
+                    "frame_color": "#BA7149",
+                    "opacity": 0.4,
+                    "pattern": "diagonal_down"
+                  },
+                  "layer": 3,
+                  "min_radius": 25.0,
+                  "min_spacing": 0.2,
+                  "min_width": 0.08
+                },
+                "SLAB": {
+                  "color": "#80A7C8",
+                  "datatype": 0,
+                  "display": {
+                    "border": {
+                      "opacity": 1.0,
+                      "style": "solid",
+                      "width_px": 1.0
+                    },
+                    "fill_color": "#80A7C8",
+                    "frame_color": "#80A7C8",
+                    "opacity": 0.25,
+                    "pattern": "diagonal_up"
+                  },
+                  "layer": 2
+                }
+              },
+              "name": "Lumicron Demo PDK",
+              "version": "0.1.0"
+            }
+          ],
+          "project_id": "9a9ba01f-34ad-41d3-80c7-e7a983310f25",
+          "schema": 1
+        }
+      },
+      "id": "lmc_056fd442c6f5a770e261a997",
+      "joins": [],
+      "name": "ring_filter_bank",
+      "objects": [
+        {
+          "elementIndex": 0,
+          "id": "lai_ad8cd504c8d0da7dbf98da50",
+          "kind": "cellref",
+          "reference": {
+            "cell": "RingBus_e85ea5722ec3",
+            "connectedPorts": [],
+            "connectedPortsByIndex": {},
+            "definitionID": "lmc_0a0c201d4644597d6827e22c",
+            "magnification": 1.0,
+            "originMicrons": [
+              1.0040000000000013,
+              26.6684
+            ],
+            "rotationDegrees": 0.0,
+            "xReflection": false
+          },
+          "shapeIds": [
+            "lms_facb61585f83bd9fb8af5b79"
+          ],
+          "shapes": [
+            {
+              "emissionIndex": 0,
+              "id": "lms_facb61585f83bd9fb8af5b79",
+              "kind": "reference"
+            }
+          ],
+          "sourceLocation": {
+            "file": "Sketch/ring_filter_bank.py",
+            "function": "<module>",
+            "line": 10
+          }
+        },
+        {
+          "elementIndex": 1,
+          "id": "lai_73644397c05d47a4a189f061",
+          "kind": "cellref",
+          "reference": {
+            "cell": "RingBus_e85ea5722ec3",
+            "connectedPorts": [],
+            "connectedPortsByIndex": {},
+            "definitionID": "lmc_0a0c201d4644597d6827e22c",
+            "magnification": 1.0,
+            "originMicrons": [
+              1.004,
+              -23.3316
+            ],
+            "rotationDegrees": 0.0,
+            "xReflection": true
+          },
+          "shapeIds": [
+            "lms_eb29eda8e6413fb23570a5e4"
+          ],
+          "shapes": [
+            {
+              "emissionIndex": 0,
+              "id": "lms_eb29eda8e6413fb23570a5e4",
+              "kind": "reference"
+            }
+          ],
+          "sourceLocation": {
+            "file": "Sketch/ring_filter_bank.py",
+            "function": "<module>",
+            "line": 11
+          }
+        }
+      ],
+      "ports": [],
+      "routes": []
+    }
+  ],
+  "schema": "com.elyonsemi.lumicron.layout-metadata",
+  "schemaVersion": 2,
+  "shapeIdentity": {
+    "attribute": 126,
+    "strategy": "gds-property",
+    "valuePrefix": "LUMICRON_SHAPE_ID="
+  },
+  "sourceLayout": {
+    "byteCount": 6824,
+    "fileName": "ring_filter_bank.gds",
+    "format": "gdsii",
+    "hierarchyFlattened": false,
+    "precisionMeters": 1e-09,
+    "sha256": "aea614cd924b98ba408ef827ac79a45af9a0993a83ea5b44945c45d86ab58e9f",
+    "topCell": "ring_filter_bank",
+    "unitMeters": 1e-06
+  }
+}

@@ -1,0 +1,4546 @@
+{
+  "cells": [
+    {
+      "connectedPorts": [],
+      "customData": {
+        "lumicron.package_origin": {
+          "content_digest": "869ebd786ba9044c6806dc5ad9f5bf34aecbaccec15698df647cbd078fa3830a",
+          "environment_id": "lenv_93f39637e35451951a3c99f973c91ba3db9197e10847476f2340b06bc4d2337e",
+          "id": "lumicron.demo",
+          "name": "Lumicron Demo PDK",
+          "process": {
+            "content_digest": "869ebd786ba9044c6806dc5ad9f5bf34aecbaccec15698df647cbd078fa3830a",
+            "id": "lumicron.demo",
+            "name": "Lumicron Demo PDK",
+            "version": "0.1.0"
+          },
+          "revision": "00a985f4dbf72e4ceb10988ccc6b3f383ad155c4",
+          "source": "components.py",
+          "version": "0.1.0"
+        }
+      },
+      "id": "lmc_e542e6b90ca3977c5cd9c122",
+      "joins": [],
+      "name": "MMI1x2_d08c562f53df",
+      "objects": [
+        {
+          "elementIndex": 0,
+          "id": "lai_093f66e08eb890a4a24fc0aa",
+          "kind": "rect",
+          "layer": {
+            "datatype": 0,
+            "layer": 1
+          },
+          "shapeIds": [
+            "lms_3a0769fbfdeeb2d04c42f252"
+          ],
+          "shapes": [
+            {
+              "emissionIndex": 0,
+              "id": "lms_3a0769fbfdeeb2d04c42f252",
+              "kind": "polygon"
+            }
+          ],
+          "sourceLocation": {
+            "file": ".lumicron/packages/git/92a423954c3c7c3e64de6a09d7f83b611b8df0866c3a60e26897462390dd4b9d/00a985f4dbf72e4ceb10988ccc6b3f383ad155c4/pdk/components.py",
+            "function": "MMI1x2",
+            "line": 120
+          }
+        },
+        {
+          "elementIndex": 1,
+          "id": "lai_ea4ff8b8544344e2a5c69456ed6c020a",
+          "kind": "polygon",
+          "layer": {
+            "datatype": 0,
+            "layer": 1
+          },
+          "shapeIds": [
+            "lms_3314ae23d3873ab00723b7cb"
+          ],
+          "shapes": [
+            {
+              "emissionIndex": 0,
+              "id": "lms_3314ae23d3873ab00723b7cb",
+              "kind": "polygon"
+            }
+          ],
+          "sourceLocation": {
+            "file": ".lumicron/packages/git/92a423954c3c7c3e64de6a09d7f83b611b8df0866c3a60e26897462390dd4b9d/00a985f4dbf72e4ceb10988ccc6b3f383ad155c4/pdk/components.py",
+            "function": "MMI1x2",
+            "line": 124
+          }
+        },
+        {
+          "elementIndex": 2,
+          "id": "lai_b1b059dab0444667bd625b8a45a2fe5b",
+          "kind": "polygon",
+          "layer": {
+            "datatype": 0,
+            "layer": 1
+          },
+          "shapeIds": [
+            "lms_0857c725c457d4bfd2c20c6f"
+          ],
+          "shapes": [
+            {
+              "emissionIndex": 0,
+              "id": "lms_0857c725c457d4bfd2c20c6f",
+              "kind": "polygon"
+            }
+          ],
+          "sourceLocation": {
+            "file": ".lumicron/packages/git/92a423954c3c7c3e64de6a09d7f83b611b8df0866c3a60e26897462390dd4b9d/00a985f4dbf72e4ceb10988ccc6b3f383ad155c4/pdk/components.py",
+            "function": "MMI1x2",
+            "line": 126
+          }
+        },
+        {
+          "elementIndex": 3,
+          "id": "lai_96eb9f1e700c496a8483fba6ca6adf85",
+          "kind": "polygon",
+          "layer": {
+            "datatype": 0,
+            "layer": 1
+          },
+          "shapeIds": [
+            "lms_aaaa51adf13dffbee5c51558"
+          ],
+          "shapes": [
+            {
+              "emissionIndex": 0,
+              "id": "lms_aaaa51adf13dffbee5c51558",
+              "kind": "polygon"
+            }
+          ],
+          "sourceLocation": {
+            "file": ".lumicron/packages/git/92a423954c3c7c3e64de6a09d7f83b611b8df0866c3a60e26897462390dd4b9d/00a985f4dbf72e4ceb10988ccc6b3f383ad155c4/pdk/components.py",
+            "function": "MMI1x2",
+            "line": 130
+          }
+        }
+      ],
+      "pcell": {
+        "definitionID": "d08c562f53dfa66349c1cc48f43650f51d74d09053dbb0df56a10b3d36ad2f71",
+        "function": "MMI1x2",
+        "module": "_lumicron_package_a5e2d27dccef7345b36d3d09.components",
+        "parameters": [
+          {
+            "encoding": "json",
+            "name": "length",
+            "value": 20.0
+          },
+          {
+            "encoding": "json",
+            "name": "width",
+            "value": 6.0
+          },
+          {
+            "encoding": "json",
+            "name": "pitch",
+            "value": 3.0
+          },
+          {
+            "encoding": "json",
+            "name": "split_ratio",
+            "value": 0.5
+          }
+        ]
+      },
+      "ports": [
+        {
+          "directionDegrees": 180.0,
+          "id": "lmp_8e044c8594baae38a976d64b",
+          "layer": {
+            "datatype": 0,
+            "layer": 1
+          },
+          "name": "i1",
+          "portType": "optical",
+          "positionMicrons": [
+            -10.0,
+            0.0
+          ],
+          "routeProfile": "strip",
+          "widthMicrons": 0.5
+        },
+        {
+          "directionDegrees": 0.0,
+          "id": "lmp_2d75b15f034de5633cc01dae",
+          "layer": {
+            "datatype": 0,
+            "layer": 1
+          },
+          "name": "o1",
+          "portType": "optical",
+          "positionMicrons": [
+            30.0,
+            -1.5
+          ],
+          "routeProfile": "strip",
+          "widthMicrons": 0.5
+        },
+        {
+          "directionDegrees": 0.0,
+          "id": "lmp_33a53c1d877b35caa58e3326",
+          "layer": {
+            "datatype": 0,
+            "layer": 1
+          },
+          "name": "o2",
+          "portType": "optical",
+          "positionMicrons": [
+            30.0,
+            1.5
+          ],
+          "routeProfile": "strip",
+          "widthMicrons": 0.5
+        }
+      ],
+      "routes": []
+    },
+    {
+      "connectedPorts": [],
+      "customData": {
+        "lumicron.environment": {
+          "environment_id": "lenv_93f39637e35451951a3c99f973c91ba3db9197e10847476f2340b06bc4d2337e",
+          "packages": [
+            {
+              "content_digest": "869ebd786ba9044c6806dc5ad9f5bf34aecbaccec15698df647cbd078fa3830a",
+              "environment_id": "lenv_93f39637e35451951a3c99f973c91ba3db9197e10847476f2340b06bc4d2337e",
+              "id": "lumicron.demo",
+              "name": "Lumicron Demo PDK",
+              "process": {
+                "content_digest": "869ebd786ba9044c6806dc5ad9f5bf34aecbaccec15698df647cbd078fa3830a",
+                "id": "lumicron.demo",
+                "name": "Lumicron Demo PDK",
+                "version": "0.1.0"
+              },
+              "revision": "00a985f4dbf72e4ceb10988ccc6b3f383ad155c4",
+              "version": "0.1.0"
+            },
+            {
+              "content_digest": "68922cb8154a7d697e149e4f78152ac4edfb0381f1e6f415a512a913f7974c3f",
+              "environment_id": "lenv_93f39637e35451951a3c99f973c91ba3db9197e10847476f2340b06bc4d2337e",
+              "id": "lumicron.demo.validation",
+              "name": "Lumicron Demo Validation",
+              "process": {
+                "content_digest": "869ebd786ba9044c6806dc5ad9f5bf34aecbaccec15698df647cbd078fa3830a",
+                "id": "lumicron.demo",
+                "name": "Lumicron Demo PDK",
+                "version": "0.1.0"
+              },
+              "revision": "00a985f4dbf72e4ceb10988ccc6b3f383ad155c4",
+              "version": "0.1.0"
+            }
+          ],
+          "processes": [
+            {
+              "id": "lumicron.demo",
+              "layers": {
+                "BOX": {
+                  "color": "#A0BBC7",
+                  "datatype": 0,
+                  "display": {
+                    "border": {
+                      "opacity": 1.0,
+                      "style": "dotted",
+                      "width_px": 1.0
+                    },
+                    "fill_color": "#A0BBC7",
+                    "frame_color": "#A0BBC7",
+                    "opacity": 0.15,
+                    "pattern": "sparse_grid"
+                  },
+                  "layer": 100
+                },
+                "CLAD": {
+                  "color": "#C3CCD1",
+                  "datatype": 0,
+                  "display": {
+                    "border": {
+                      "dashes_px": [
+                        4.0,
+                        2.0,
+                        1.0,
+                        2.0
+                      ],
+                      "opacity": 1.0,
+                      "style": "custom",
+                      "width_px": 1.0
+                    },
+                    "fill_color": "#C3CCD1",
+                    "frame_color": "#C3CCD1",
+                    "opacity": 0.15,
+                    "pattern_rows": [
+                      "*.......",
+                      "........",
+                      "..*.....",
+                      "........",
+                      "....*...",
+                      "........",
+                      "......*.",
+                      "........"
+                    ]
+                  },
+                  "layer": 101
+                },
+                "CORE": {
+                  "color": "#397BB8",
+                  "datatype": 0,
+                  "display": {
+                    "border": {
+                      "opacity": 1.0,
+                      "style": "solid",
+                      "width_px": 1.0
+                    },
+                    "fill_color": "#397BB8",
+                    "frame_color": "#397BB8",
+                    "opacity": 0.4,
+                    "pattern": "sparse_dots"
+                  },
+                  "layer": 1,
+                  "min_radius": 10.0,
+                  "min_spacing": 0.1,
+                  "min_width": 0.08
+                },
+                "FLOORPLAN": {
+                  "color": "#7B858C",
+                  "datatype": 0,
+                  "display": {
+                    "border": {
+                      "opacity": 1.0,
+                      "style": "dashed",
+                      "width_px": 1.0
+                    },
+                    "fill_color": "#7B858C",
+                    "frame_color": "#7B858C",
+                    "opacity": 0.35,
+                    "pattern": "empty"
+                  },
+                  "layer": 90
+                },
+                "METAL": {
+                  "color": "#A68D39",
+                  "datatype": 0,
+                  "display": {
+                    "border": {
+                      "opacity": 1.0,
+                      "style": "solid",
+                      "width_px": 1.5
+                    },
+                    "fill_color": "#A68D39",
+                    "frame_color": "#A68D39",
+                    "opacity": 0.4,
+                    "pattern": "crosshatch"
+                  },
+                  "layer": 10,
+                  "min_spacing": 2.0,
+                  "min_width": 2.0
+                },
+                "NITRIDE": {
+                  "color": "#BA7149",
+                  "datatype": 0,
+                  "display": {
+                    "border": {
+                      "opacity": 1.0,
+                      "style": "solid",
+                      "width_px": 1.0
+                    },
+                    "fill_color": "#BA7149",
+                    "frame_color": "#BA7149",
+                    "opacity": 0.4,
+                    "pattern": "diagonal_down"
+                  },
+                  "layer": 3,
+                  "min_radius": 25.0,
+                  "min_spacing": 0.2,
+                  "min_width": 0.08
+                },
+                "SLAB": {
+                  "color": "#80A7C8",
+                  "datatype": 0,
+                  "display": {
+                    "border": {
+                      "opacity": 1.0,
+                      "style": "solid",
+                      "width_px": 1.0
+                    },
+                    "fill_color": "#80A7C8",
+                    "frame_color": "#80A7C8",
+                    "opacity": 0.25,
+                    "pattern": "diagonal_up"
+                  },
+                  "layer": 2
+                }
+              },
+              "name": "Lumicron Demo PDK",
+              "version": "0.1.0"
+            }
+          ],
+          "project_id": "9a9ba01f-34ad-41d3-80c7-e7a983310f25",
+          "schema": 1
+        }
+      },
+      "id": "lmc_03cbc4022911ea9cca39e13f",
+      "joins": [],
+      "name": "splitter_tree",
+      "objects": [
+        {
+          "elementIndex": 0,
+          "id": "lai_57efe60681c398113a5ebf22",
+          "kind": "cellref",
+          "reference": {
+            "cell": "MMI1x2_d08c562f53df",
+            "connectedPorts": [
+              "o1",
+              "o2"
+            ],
+            "connectedPortsByIndex": {},
+            "definitionID": "lmc_e542e6b90ca3977c5cd9c122",
+            "magnification": 1.0,
+            "originMicrons": [
+              11.668500000000002,
+              -0.7989
+            ],
+            "rotationDegrees": 0.0,
+            "xReflection": false
+          },
+          "shapeIds": [
+            "lms_76255d748af04faed7726ea2"
+          ],
+          "shapes": [
+            {
+              "emissionIndex": 0,
+              "id": "lms_76255d748af04faed7726ea2",
+              "kind": "reference"
+            }
+          ],
+          "sourceLocation": {
+            "file": "Sketch/splitter_tree.py",
+            "function": "<module>",
+            "line": 13
+          }
+        },
+        {
+          "elementIndex": 1,
+          "id": "lai_398a8f006ca9715ceaa403e4",
+          "kind": "cellref",
+          "reference": {
+            "cell": "MMI1x2_d08c562f53df",
+            "connectedPorts": [
+              "i1",
+              "o1",
+              "o2"
+            ],
+            "connectedPortsByIndex": {},
+            "definitionID": "lmc_e542e6b90ca3977c5cd9c122",
+            "magnification": 1.0,
+            "originMicrons": [
+              101.6685,
+              36.7011
+            ],
+            "rotationDegrees": 0.0,
+            "xReflection": false
+          },
+          "shapeIds": [
+            "lms_26fa5c7fc9ff3c288a6b4ca0"
+          ],
+          "shapes": [
+            {
+              "emissionIndex": 0,
+              "id": "lms_26fa5c7fc9ff3c288a6b4ca0",
+              "kind": "reference"
+            }
+          ],
+          "sourceLocation": {
+            "file": "Sketch/splitter_tree.py",
+            "function": "<module>",
+            "line": 14
+          }
+        },
+        {
+          "elementIndex": 2,
+          "id": "lai_549952b5aed56c85fc1db01f",
+          "kind": "cellref",
+          "reference": {
+            "cell": "MMI1x2_d08c562f53df",
+            "connectedPorts": [
+              "i1",
+              "o1",
+              "o2"
+            ],
+            "connectedPortsByIndex": {},
+            "definitionID": "lmc_e542e6b90ca3977c5cd9c122",
+            "magnification": 1.0,
+            "originMicrons": [
+              101.6685,
+              -38.2989
+            ],
+            "rotationDegrees": 0.0,
+            "xReflection": false
+          },
+          "shapeIds": [
+            "lms_a8769d57af1af3b76a25c237"
+          ],
+          "shapes": [
+            {
+              "emissionIndex": 0,
+              "id": "lms_a8769d57af1af3b76a25c237",
+              "kind": "reference"
+            }
+          ],
+          "sourceLocation": {
+            "file": "Sketch/splitter_tree.py",
+            "function": "<module>",
+            "line": 15
+          }
+        },
+        {
+          "elementIndex": 3,
+          "id": "lai_eb70364f92be1067cc6b2b52",
+          "kind": "cellref",
+          "reference": {
+            "cell": "MMI1x2_d08c562f53df",
+            "connectedPorts": [
+              "i1"
+            ],
+            "connectedPortsByIndex": {},
+            "definitionID": "lmc_e542e6b90ca3977c5cd9c122",
+            "magnification": 1.0,
+            "originMicrons": [
+              191.6685,
+              53.2011
+            ],
+            "rotationDegrees": 0.0,
+            "xReflection": false
+          },
+          "shapeIds": [
+            "lms_6d491ffdb761bcab484b6103"
+          ],
+          "shapes": [
+            {
+              "emissionIndex": 0,
+              "id": "lms_6d491ffdb761bcab484b6103",
+              "kind": "reference"
+            }
+          ],
+          "sourceLocation": {
+            "file": "Sketch/splitter_tree.py",
+            "function": "<module>",
+            "line": 16
+          }
+        },
+        {
+          "elementIndex": 4,
+          "id": "lai_2e556e9322866f8547b1b4cd",
+          "kind": "cellref",
+          "reference": {
+            "cell": "MMI1x2_d08c562f53df",
+            "connectedPorts": [
+              "i1"
+            ],
+            "connectedPortsByIndex": {},
+            "definitionID": "lmc_e542e6b90ca3977c5cd9c122",
+            "magnification": 1.0,
+            "originMicrons": [
+              191.6685,
+              20.201099999999997
+            ],
+            "rotationDegrees": 0.0,
+            "xReflection": false
+          },
+          "shapeIds": [
+            "lms_148b6cb54b83c35147fcdb78"
+          ],
+          "shapes": [
+            {
+              "emissionIndex": 0,
+              "id": "lms_148b6cb54b83c35147fcdb78",
+              "kind": "reference"
+            }
+          ],
+          "sourceLocation": {
+            "file": "Sketch/splitter_tree.py",
+            "function": "<module>",
+            "line": 17
+          }
+        },
+        {
+          "elementIndex": 5,
+          "id": "lai_5dcff159bfdce7c7dee2f9b3",
+          "kind": "cellref",
+          "reference": {
+            "cell": "MMI1x2_d08c562f53df",
+            "connectedPorts": [
+              "i1"
+            ],
+            "connectedPortsByIndex": {},
+            "definitionID": "lmc_e542e6b90ca3977c5cd9c122",
+            "magnification": 1.0,
+            "originMicrons": [
+              191.6685,
+              -21.798900000000003
+            ],
+            "rotationDegrees": 0.0,
+            "xReflection": false
+          },
+          "shapeIds": [
+            "lms_32b5ee3beaca701e588c6789"
+          ],
+          "shapes": [
+            {
+              "emissionIndex": 0,
+              "id": "lms_32b5ee3beaca701e588c6789",
+              "kind": "reference"
+            }
+          ],
+          "sourceLocation": {
+            "file": "Sketch/splitter_tree.py",
+            "function": "<module>",
+            "line": 18
+          }
+        },
+        {
+          "elementIndex": 6,
+          "id": "lai_a76b98f614bafa678a43f65f",
+          "kind": "cellref",
+          "reference": {
+            "cell": "MMI1x2_d08c562f53df",
+            "connectedPorts": [
+              "i1"
+            ],
+            "connectedPortsByIndex": {},
+            "definitionID": "lmc_e542e6b90ca3977c5cd9c122",
+            "magnification": 1.0,
+            "originMicrons": [
+              191.6685,
+              -54.7989
+            ],
+            "rotationDegrees": 0.0,
+            "xReflection": false
+          },
+          "shapeIds": [
+            "lms_62619c74bcb26c073023d5e5"
+          ],
+          "shapes": [
+            {
+              "emissionIndex": 0,
+              "id": "lms_62619c74bcb26c073023d5e5",
+              "kind": "reference"
+            }
+          ],
+          "sourceLocation": {
+            "file": "Sketch/splitter_tree.py",
+            "function": "<module>",
+            "line": 19
+          }
+        },
+        {
+          "elementIndex": 7,
+          "id": "lai_99d87888697c47739db17c113d371585",
+          "kind": "flexroute",
+          "layer": {
+            "datatype": 0,
+            "layer": 1
+          },
+          "route": {
+            "authoredCenterlineMicrons": [
+              [
+                41.6685,
+                0.7011
+              ],
+              [
+                50.63873095416223,
+                0.7011
+              ],
+              [
+                82.69826904583778,
+                36.7011
+              ],
+              [
+                91.6685,
+                36.7011
+              ]
+            ],
+            "bendDecompositionConfidence": "high",
+            "bendDecompositionMethod": "analytic-circular-tangent-trims-with-rendered-residual",
+            "bendLengthMicrons": 33.6949399478565,
+            "bendP": 0.5,
+            "bendType": "circular",
+            "declaredBendRadiusMicrons": 20.0,
+            "lengthMethod": "gdstk-rendered-spine",
+            "lengthMicrons": 63.99631277251626,
+            "maximumRealizedBendRadiusMicrons": 19.98,
+            "minimumRealizedBendRadiusMicrons": 19.98,
+            "offsetMicrons": 0.0,
+            "realizedBendRadiusMethod": "constant-circular-rendered-centerline-radius",
+            "renderedCenterlineMicrons": [
+              [
+                41.6685,
+                0.7011
+              ],
+              [
+                41.677470230954164,
+                0.7011000000000003
+              ],
+              [
+                42.07858025750375,
+                0.7051266633487572
+              ],
+              [
+                42.47952860887389,
+                0.7172050303702306
+              ],
+              [
+                42.88015367505143,
+                0.7373302326442221
+              ],
+              [
+                43.28029397632963,
+                0.7654941583174377
+              ],
+              [
+                43.67978822839562,
+                0.8016854553731392
+              ],
+              [
+                44.0784754073392,
+                0.8458895362067729
+              ],
+              [
+                44.47619481455665,
+                0.898088583505821
+              ],
+              [
+                44.872786141523456,
+                0.9582615574313778
+              ],
+              [
+                45.268089534409704,
+                1.0263842040986901
+              ],
+              [
+                45.6619456585123,
+                1.1024290653531494
+              ],
+              [
+                46.05419576247795,
+                1.1863654898378293
+              ],
+              [
+                46.44468174229091,
+                1.278159645348122
+              ],
+              [
+                46.83324620499992,
+                1.3777745324684396
+              ],
+              [
+                47.21973253215847,
+                1.4851699994855778
+              ],
+              [
+                47.60398494295291,
+                1.600302758572628
+              ],
+              [
+                47.98584855699292,
+                1.7231264032369644
+              ],
+              [
+                48.365169456739096,
+                1.8535914270253038
+              ],
+              [
+                48.74179474954232,
+                1.9916452434782315
+              ],
+              [
+                49.1155726292702,
+                2.1372322073261856
+              ],
+              [
+                49.48635243749541,
+                2.2902936369183813
+              ],
+              [
+                49.85398472422155,
+                2.4507678378755706
+              ],
+              [
+                50.218321308121794,
+                2.6185901279571766
+              ],
+              [
+                50.57921533626632,
+                2.793692863132705
+              ],
+              [
+                50.9365213433142,
+                2.976005464847006
+              ],
+              [
+                51.290095310146015,
+                3.16545444846831
+              ],
+              [
+                51.6397947219136,
+                3.3619634529076556
+              ],
+              [
+                51.98547862548337,
+                3.5654532713976756
+              ],
+              [
+                52.32700768625024,
+                3.7758418834184653
+              ],
+              [
+                52.66424424429915,
+                3.9930444877574978
+              ],
+              [
+                52.99705236989154,
+                4.216973536690446
+              ],
+              [
+                53.32529791825449,
+                4.447538771268949
+              ],
+              [
+                53.64884858365036,
+                4.684647257701261
+              ],
+              [
+                53.96757395270521,
+                4.928203424811002
+              ],
+              [
+                54.28134555697439,
+                5.178109102558993
+              ],
+              [
+                54.59003692472428,
+                5.434263561612571
+              ],
+              [
+                54.8935236319092,
+                5.696563553946524
+              ],
+              [
+                55.191683352322855,
+                5.964903354459199
+              ],
+              [
+                55.484395906904375,
+                6.239174803587062
+              ],
+              [
+                55.77154331217875,
+                6.519267350900497
+              ],
+              [
+                56.05300982781239,
+                6.805068099663318
+              ],
+              [
+                56.328682003264525,
+                7.096461852337981
+              ],
+              [
+                56.59844872351562,
+                7.39333115701818
+              ],
+              [
+                76.73855127648437,
+                30.00886884298182
+              ],
+              [
+                77.00831799673547,
+                30.305738147662012
+              ],
+              [
+                77.2839901721876,
+                30.597131900336677
+              ],
+              [
+                77.56545668782125,
+                30.882932649099494
+              ],
+              [
+                77.85260409309562,
+                31.16302519641293
+              ],
+              [
+                78.14531664767713,
+                31.437296645540794
+              ],
+              [
+                78.4434763680908,
+                31.705636446053468
+              ],
+              [
+                78.74696307527572,
+                31.967936438387422
+              ],
+              [
+                79.05565444302562,
+                32.224090897441
+              ],
+              [
+                79.3694260472948,
+                32.47399657518899
+              ],
+              [
+                79.68815141634964,
+                32.717552742298736
+              ],
+              [
+                80.01170208174551,
+                32.95466122873104
+              ],
+              [
+                80.33994763010845,
+                33.18522646330955
+              ],
+              [
+                80.67275575570085,
+                33.4091555122425
+              ],
+              [
+                81.00999231374975,
+                33.62635811658153
+              ],
+              [
+                81.35152137451664,
+                33.83674672860232
+              ],
+              [
+                81.6972052780864,
+                34.04023654709234
+              ],
+              [
+                82.04690468985399,
+                34.23674555153168
+              ],
+              [
+                82.4004786566858,
+                34.42619453515299
+              ],
+              [
+                82.75778466373367,
+                34.60850713686729
+              ],
+              [
+                83.1186786918782,
+                34.78360987204282
+              ],
+              [
+                83.48301527577846,
+                34.95143216212442
+              ],
+              [
+                83.85064756250458,
+                35.111906363081616
+              ],
+              [
+                84.2214273707298,
+                35.26496779267381
+              ],
+              [
+                84.59520525045768,
+                35.41055475652176
+              ],
+              [
+                84.97183054326091,
+                35.548608572974686
+              ],
+              [
+                85.35115144300707,
+                35.67907359676303
+              ],
+              [
+                85.7330150570471,
+                35.80189724142737
+              ],
+              [
+                86.11726746784153,
+                35.917030000514416
+              ],
+              [
+                86.50375379500008,
+                36.02442546753156
+              ],
+              [
+                86.89231825770909,
+                36.124040354651875
+              ],
+              [
+                87.28280423752204,
+                36.21583451016217
+              ],
+              [
+                87.6750543414877,
+                36.299770934646844
+              ],
+              [
+                88.06891046559029,
+                36.3758157959013
+              ],
+              [
+                88.46421385847654,
+                36.443938442568616
+              ],
+              [
+                88.86080518544334,
+                36.50411141649417
+              ],
+              [
+                89.2585245926608,
+                36.556310463793224
+              ],
+              [
+                89.65721177160438,
+                36.600514544626854
+              ],
+              [
+                90.05670602367036,
+                36.636705841682556
+              ],
+              [
+                90.45684632494856,
+                36.66486976735577
+              ],
+              [
+                90.85747139112611,
+                36.68499496962976
+              ],
+              [
+                91.25841974249624,
+                36.697073336651236
+              ],
+              [
+                91.65952976904583,
+                36.7011
+              ],
+              [
+                91.6685,
+                36.7011
+              ]
+            ],
+            "straightLengthMicrons": 30.30137282465976,
+            "toleranceMicrons": 0.001,
+            "widthEndMicrons": null,
+            "widthMicrons": 0.5
+          },
+          "semanticRoute": {
+            "endpoints": [
+              {
+                "coordinateFrame": "parentCell",
+                "instanceID": "lai_57efe60681c398113a5ebf22",
+                "kind": "instancePort",
+                "parentCell": "splitter_tree",
+                "portName": "o2",
+                "portType": "optical",
+                "positionMicrons": [
+                  41.6685,
+                  0.7011
+                ]
+              },
+              {
+                "coordinateFrame": "parentCell",
+                "instanceID": "lai_398a8f006ca9715ceaa403e4",
+                "kind": "instancePort",
+                "parentCell": "splitter_tree",
+                "portName": "i1",
+                "portType": "optical",
+                "positionMicrons": [
+                  91.6685,
+                  36.7011
+                ]
+              }
+            ],
+            "groupId": "lra_8ad5f4e54604e8175a6765ea",
+            "profileName": "strip",
+            "role": "primary-centerline-section",
+            "routeKind": "route",
+            "sectionIndex": 0,
+            "selectable": false,
+            "strokeIndex": 0
+          },
+          "shapeIds": [
+            "lms_9dd804354d35953ad495d1fe"
+          ],
+          "shapes": [
+            {
+              "emissionIndex": 0,
+              "id": "lms_9dd804354d35953ad495d1fe",
+              "kind": "polygon"
+            }
+          ],
+          "sourceLocation": {
+            "file": "Sketch/splitter_tree.py",
+            "function": "<module>",
+            "line": 31
+          }
+        },
+        {
+          "elementIndex": 8,
+          "id": "lai_a7ce2641521545f38e39935989d8b10d",
+          "kind": "flexroute",
+          "layer": {
+            "datatype": 0,
+            "layer": 1
+          },
+          "route": {
+            "authoredCenterlineMicrons": [
+              [
+                41.6685,
+                -2.2989
+              ],
+              [
+                50.63873095416223,
+                -2.2989
+              ],
+              [
+                82.69826904583778,
+                -38.2989
+              ],
+              [
+                91.6685,
+                -38.2989
+              ]
+            ],
+            "bendDecompositionConfidence": "high",
+            "bendDecompositionMethod": "analytic-circular-tangent-trims-with-rendered-residual",
+            "bendLengthMicrons": 33.69493994785651,
+            "bendP": 0.5,
+            "bendType": "circular",
+            "declaredBendRadiusMicrons": 20.0,
+            "lengthMethod": "gdstk-rendered-spine",
+            "lengthMicrons": 63.99631277251627,
+            "maximumRealizedBendRadiusMicrons": 19.98,
+            "minimumRealizedBendRadiusMicrons": 19.98,
+            "offsetMicrons": 0.0,
+            "realizedBendRadiusMethod": "constant-circular-rendered-centerline-radius",
+            "renderedCenterlineMicrons": [
+              [
+                41.6685,
+                -2.2989
+              ],
+              [
+                41.677470230954164,
+                -2.2988999999999997
+              ],
+              [
+                42.07858025750375,
+                -2.3029266633487566
+              ],
+              [
+                42.47952860887389,
+                -2.31500503037023
+              ],
+              [
+                42.88015367505143,
+                -2.3351302326442216
+              ],
+              [
+                43.28029397632963,
+                -2.363294158317437
+              ],
+              [
+                43.67978822839562,
+                -2.3994854553731386
+              ],
+              [
+                44.0784754073392,
+                -2.4436895362067723
+              ],
+              [
+                44.47619481455665,
+                -2.4958885835058204
+              ],
+              [
+                44.872786141523456,
+                -2.556061557431377
+              ],
+              [
+                45.268089534409704,
+                -2.6241842040986896
+              ],
+              [
+                45.6619456585123,
+                -2.700229065353149
+              ],
+              [
+                46.05419576247795,
+                -2.7841654898378287
+              ],
+              [
+                46.44468174229091,
+                -2.8759596453481215
+              ],
+              [
+                46.83324620499992,
+                -2.975574532468439
+              ],
+              [
+                47.21973253215847,
+                -3.0829699994855773
+              ],
+              [
+                47.60398494295291,
+                -3.1981027585726274
+              ],
+              [
+                47.98584855699292,
+                -3.320926403236964
+              ],
+              [
+                48.365169456739096,
+                -3.451391427025303
+              ],
+              [
+                48.74179474954232,
+                -3.589445243478231
+              ],
+              [
+                49.1155726292702,
+                -3.735032207326185
+              ],
+              [
+                49.48635243749541,
+                -3.8880936369183807
+              ],
+              [
+                49.85398472422155,
+                -4.04856783787557
+              ],
+              [
+                50.218321308121794,
+                -4.216390127957176
+              ],
+              [
+                50.57921533626632,
+                -4.391492863132704
+              ],
+              [
+                50.9365213433142,
+                -4.5738054648470055
+              ],
+              [
+                51.290095310146015,
+                -4.7632544484683095
+              ],
+              [
+                51.6397947219136,
+                -4.959763452907655
+              ],
+              [
+                51.98547862548337,
+                -5.163253271397675
+              ],
+              [
+                52.32700768625024,
+                -5.373641883418465
+              ],
+              [
+                52.66424424429915,
+                -5.590844487757497
+              ],
+              [
+                52.99705236989154,
+                -5.814773536690446
+              ],
+              [
+                53.32529791825449,
+                -6.045338771268948
+              ],
+              [
+                53.64884858365036,
+                -6.282447257701261
+              ],
+              [
+                53.96757395270521,
+                -6.526003424811002
+              ],
+              [
+                54.28134555697439,
+                -6.775909102558993
+              ],
+              [
+                54.59003692472428,
+                -7.032063561612571
+              ],
+              [
+                54.8935236319092,
+                -7.294363553946523
+              ],
+              [
+                55.191683352322855,
+                -7.562703354459199
+              ],
+              [
+                55.484395906904375,
+                -7.8369748035870614
+              ],
+              [
+                55.77154331217875,
+                -8.117067350900497
+              ],
+              [
+                56.05300982781239,
+                -8.402868099663317
+              ],
+              [
+                56.328682003264525,
+                -8.69426185233798
+              ],
+              [
+                56.59844872351562,
+                -8.991131157018179
+              ],
+              [
+                76.73855127648437,
+                -31.606668842981826
+              ],
+              [
+                77.00831799673547,
+                -31.90353814766202
+              ],
+              [
+                77.2839901721876,
+                -32.194931900336684
+              ],
+              [
+                77.56545668782125,
+                -32.4807326490995
+              ],
+              [
+                77.85260409309562,
+                -32.76082519641294
+              ],
+              [
+                78.14531664767713,
+                -33.035096645540804
+              ],
+              [
+                78.4434763680908,
+                -33.303436446053475
+              ],
+              [
+                78.74696307527572,
+                -33.56573643838743
+              ],
+              [
+                79.05565444302562,
+                -33.82189089744101
+              ],
+              [
+                79.3694260472948,
+                -34.071796575189
+              ],
+              [
+                79.68815141634964,
+                -34.31535274229874
+              ],
+              [
+                80.01170208174551,
+                -34.55246122873105
+              ],
+              [
+                80.33994763010845,
+                -34.783026463309554
+              ],
+              [
+                80.67275575570085,
+                -35.006955512242506
+              ],
+              [
+                81.00999231374975,
+                -35.224158116581535
+              ],
+              [
+                81.35152137451664,
+                -35.43454672860233
+              ],
+              [
+                81.6972052780864,
+                -35.63803654709235
+              ],
+              [
+                82.04690468985399,
+                -35.83454555153169
+              ],
+              [
+                82.4004786566858,
+                -36.023994535152994
+              ],
+              [
+                82.75778466373367,
+                -36.206307136867295
+              ],
+              [
+                83.1186786918782,
+                -36.38140987204282
+              ],
+              [
+                83.48301527577846,
+                -36.549232162124426
+              ],
+              [
+                83.85064756250458,
+                -36.70970636308162
+              ],
+              [
+                84.2214273707298,
+                -36.862767792673814
+              ],
+              [
+                84.59520525045768,
+                -37.00835475652177
+              ],
+              [
+                84.97183054326091,
+                -37.14640857297469
+              ],
+              [
+                85.35115144300707,
+                -37.27687359676304
+              ],
+              [
+                85.7330150570471,
+                -37.399697241427376
+              ],
+              [
+                86.11726746784153,
+                -37.51483000051442
+              ],
+              [
+                86.50375379500008,
+                -37.622225467531564
+              ],
+              [
+                86.89231825770909,
+                -37.72184035465188
+              ],
+              [
+                87.28280423752204,
+                -37.813634510162174
+              ],
+              [
+                87.6750543414877,
+                -37.89757093464685
+              ],
+              [
+                88.06891046559029,
+                -37.97361579590131
+              ],
+              [
+                88.46421385847654,
+                -38.04173844256862
+              ],
+              [
+                88.86080518544334,
+                -38.101911416494175
+              ],
+              [
+                89.2585245926608,
+                -38.15411046379323
+              ],
+              [
+                89.65721177160438,
+                -38.19831454462686
+              ],
+              [
+                90.05670602367036,
+                -38.23450584168256
+              ],
+              [
+                90.45684632494856,
+                -38.262669767355774
+              ],
+              [
+                90.85747139112611,
+                -38.28279496962977
+              ],
+              [
+                91.25841974249624,
+                -38.29487333665124
+              ],
+              [
+                91.65952976904583,
+                -38.2989
+              ],
+              [
+                91.6685,
+                -38.2989
+              ]
+            ],
+            "straightLengthMicrons": 30.30137282465976,
+            "toleranceMicrons": 0.001,
+            "widthEndMicrons": null,
+            "widthMicrons": 0.5
+          },
+          "semanticRoute": {
+            "endpoints": [
+              {
+                "coordinateFrame": "parentCell",
+                "instanceID": "lai_57efe60681c398113a5ebf22",
+                "kind": "instancePort",
+                "parentCell": "splitter_tree",
+                "portName": "o1",
+                "portType": "optical",
+                "positionMicrons": [
+                  41.6685,
+                  -2.2989
+                ]
+              },
+              {
+                "coordinateFrame": "parentCell",
+                "instanceID": "lai_549952b5aed56c85fc1db01f",
+                "kind": "instancePort",
+                "parentCell": "splitter_tree",
+                "portName": "i1",
+                "portType": "optical",
+                "positionMicrons": [
+                  91.6685,
+                  -38.2989
+                ]
+              }
+            ],
+            "groupId": "lra_42aabc1c495984960e301339",
+            "profileName": "strip",
+            "role": "primary-centerline-section",
+            "routeKind": "route",
+            "sectionIndex": 0,
+            "selectable": false,
+            "strokeIndex": 0
+          },
+          "shapeIds": [
+            "lms_e11c176433054654de3a7c93"
+          ],
+          "shapes": [
+            {
+              "emissionIndex": 0,
+              "id": "lms_e11c176433054654de3a7c93",
+              "kind": "polygon"
+            }
+          ],
+          "sourceLocation": {
+            "file": "Sketch/splitter_tree.py",
+            "function": "<module>",
+            "line": 32
+          }
+        },
+        {
+          "elementIndex": 9,
+          "id": "lai_a4cdc3b2d6b846c58e69e48fd3d168da",
+          "kind": "flexroute",
+          "layer": {
+            "datatype": 0,
+            "layer": 1
+          },
+          "route": {
+            "authoredCenterlineMicrons": [
+              [
+                131.6685,
+                -39.7989
+              ],
+              [
+                135.0373466524513,
+                -39.7989
+              ],
+              [
+                178.29965334754868,
+                -54.7989
+              ],
+              [
+                181.6685,
+                -54.7989
+              ]
+            ],
+            "bendDecompositionConfidence": "high",
+            "bendDecompositionMethod": "analytic-circular-tangent-trims-with-rendered-residual",
+            "bendLengthMicrons": 13.336504016648952,
+            "bendP": 0.5,
+            "bendType": "circular",
+            "declaredBendRadiusMicrons": 20.0,
+            "lengthMethod": "gdstk-rendered-spine",
+            "lengthMicrons": 52.40122778279204,
+            "maximumRealizedBendRadiusMicrons": 19.98,
+            "minimumRealizedBendRadiusMicrons": 19.98,
+            "offsetMicrons": 0.0,
+            "realizedBendRadiusMethod": "constant-circular-rendered-centerline-radius",
+            "renderedCenterlineMicrons": [
+              [
+                131.6685,
+                -39.7989
+              ],
+              [
+                131.67186884665244,
+                -39.7989
+              ],
+              [
+                132.0641000666625,
+                -39.802750354233694
+              ],
+              [
+                132.45618011258458,
+                -39.814299932927995
+              ],
+              [
+                132.8479578685964,
+                -39.83354428463451
+              ],
+              [
+                133.23928233538456,
+                -39.86047599217899
+              ],
+              [
+                133.63000268834264,
+                -39.89508467551995
+              ],
+              [
+                134.01996833570237,
+                -39.93735699574947
+              ],
+              [
+                134.40902897657472,
+                -39.98727666023417
+              ],
+              [
+                134.79703465887908,
+                -40.04482442889484
+              ],
+              [
+                135.18383583713776,
+                -40.109978121621886
+              ],
+              [
+                135.56928343011413,
+                -40.18271262682407
+              ],
+              [
+                135.9532288782715,
+                -40.262999911106974
+              ],
+              [
+                136.3355242010311,
+                -40.35080903007773
+              ],
+              [
+                136.71602205380688,
+                -40.44610614027157
+              ],
+              [
+                137.0945757847952,
+                -40.54885451219582
+              ],
+              [
+                137.47103949149755,
+                -40.65901454448624
+              ],
+              [
+                137.8452680769542,
+                -40.77654377917019
+              ],
+              [
+                138.21711730566784,
+                -40.90139691803081
+              ],
+              [
+                175.11988269433215,
+                -53.696403081969194
+              ],
+              [
+                175.4917319230458,
+                -53.82125622082982
+              ],
+              [
+                175.86596050850244,
+                -53.93878545551377
+              ],
+              [
+                176.24242421520478,
+                -54.04894548780419
+              ],
+              [
+                176.6209779461931,
+                -54.15169385972844
+              ],
+              [
+                177.0014757989689,
+                -54.24699096992227
+              ],
+              [
+                177.3837711217285,
+                -54.33480008889303
+              ],
+              [
+                177.76771656988586,
+                -54.415087373175936
+              ],
+              [
+                178.15316416286223,
+                -54.48782187837812
+              ],
+              [
+                178.5399653411209,
+                -54.552975571105165
+              ],
+              [
+                178.92797102342527,
+                -54.610523339765834
+              ],
+              [
+                179.31703166429764,
+                -54.66044300425054
+              ],
+              [
+                179.70699731165737,
+                -54.70271532448005
+              ],
+              [
+                180.09771766461543,
+                -54.737324007821016
+              ],
+              [
+                180.48904213140358,
+                -54.76425571536549
+              ],
+              [
+                180.88081988741544,
+                -54.78350006707201
+              ],
+              [
+                181.27289993333753,
+                -54.79504964576631
+              ],
+              [
+                181.66513115334755,
+                -54.7989
+              ],
+              [
+                181.6685,
+                -54.7989
+              ]
+            ],
+            "straightLengthMicrons": 39.06472376614309,
+            "toleranceMicrons": 0.001,
+            "widthEndMicrons": null,
+            "widthMicrons": 0.5
+          },
+          "semanticRoute": {
+            "endpoints": [
+              {
+                "coordinateFrame": "parentCell",
+                "instanceID": "lai_549952b5aed56c85fc1db01f",
+                "kind": "instancePort",
+                "parentCell": "splitter_tree",
+                "portName": "o1",
+                "portType": "optical",
+                "positionMicrons": [
+                  131.6685,
+                  -39.7989
+                ]
+              },
+              {
+                "coordinateFrame": "parentCell",
+                "instanceID": "lai_a76b98f614bafa678a43f65f",
+                "kind": "instancePort",
+                "parentCell": "splitter_tree",
+                "portName": "i1",
+                "portType": "optical",
+                "positionMicrons": [
+                  181.6685,
+                  -54.7989
+                ]
+              }
+            ],
+            "groupId": "lra_ab08e6efdf884ca494b4298c",
+            "profileName": "strip",
+            "role": "primary-centerline-section",
+            "routeKind": "route",
+            "sectionIndex": 0,
+            "selectable": false,
+            "strokeIndex": 0
+          },
+          "shapeIds": [
+            "lms_53e65608518ff21a8c5838c1"
+          ],
+          "shapes": [
+            {
+              "emissionIndex": 0,
+              "id": "lms_53e65608518ff21a8c5838c1",
+              "kind": "polygon"
+            }
+          ],
+          "sourceLocation": {
+            "file": "Sketch/splitter_tree.py",
+            "function": "<module>",
+            "line": 33
+          }
+        },
+        {
+          "elementIndex": 10,
+          "id": "lai_0ccc97692aec4bd0ab67c50396c74156",
+          "kind": "flexroute",
+          "layer": {
+            "datatype": 0,
+            "layer": 1
+          },
+          "route": {
+            "authoredCenterlineMicrons": [
+              [
+                131.6685,
+                -36.7989
+              ],
+              [
+                135.0373466524513,
+                -36.7989
+              ],
+              [
+                178.29965334754868,
+                -21.798900000000003
+              ],
+              [
+                181.6685,
+                -21.798900000000003
+              ]
+            ],
+            "bendDecompositionConfidence": "high",
+            "bendDecompositionMethod": "analytic-circular-tangent-trims-with-rendered-residual",
+            "bendLengthMicrons": 13.336504016648952,
+            "bendP": 0.5,
+            "bendType": "circular",
+            "declaredBendRadiusMicrons": 20.0,
+            "lengthMethod": "gdstk-rendered-spine",
+            "lengthMicrons": 52.40122778279204,
+            "maximumRealizedBendRadiusMicrons": 19.98,
+            "minimumRealizedBendRadiusMicrons": 19.98,
+            "offsetMicrons": 0.0,
+            "realizedBendRadiusMethod": "constant-circular-rendered-centerline-radius",
+            "renderedCenterlineMicrons": [
+              [
+                131.6685,
+                -36.7989
+              ],
+              [
+                131.67186884665244,
+                -36.7989
+              ],
+              [
+                132.0641000666625,
+                -36.79504964576631
+              ],
+              [
+                132.45618011258458,
+                -36.78350006707202
+              ],
+              [
+                132.8479578685964,
+                -36.76425571536549
+              ],
+              [
+                133.23928233538456,
+                -36.737324007821016
+              ],
+              [
+                133.63000268834264,
+                -36.70271532448005
+              ],
+              [
+                134.01996833570237,
+                -36.66044300425054
+              ],
+              [
+                134.40902897657472,
+                -36.61052333976584
+              ],
+              [
+                134.79703465887908,
+                -36.55297557110517
+              ],
+              [
+                135.18383583713776,
+                -36.48782187837813
+              ],
+              [
+                135.56928343011413,
+                -36.41508737317594
+              ],
+              [
+                135.9532288782715,
+                -36.33480008889303
+              ],
+              [
+                136.3355242010311,
+                -36.24699096992228
+              ],
+              [
+                136.71602205380688,
+                -36.15169385972844
+              ],
+              [
+                137.0945757847952,
+                -36.04894548780419
+              ],
+              [
+                137.47103949149755,
+                -35.93878545551377
+              ],
+              [
+                137.8452680769542,
+                -35.821256220829824
+              ],
+              [
+                138.21711730566784,
+                -35.6964030819692
+              ],
+              [
+                175.11988269433215,
+                -22.90139691803081
+              ],
+              [
+                175.4917319230458,
+                -22.77654377917019
+              ],
+              [
+                175.86596050850244,
+                -22.659014544486244
+              ],
+              [
+                176.24242421520478,
+                -22.54885451219582
+              ],
+              [
+                176.6209779461931,
+                -22.446106140271567
+              ],
+              [
+                177.0014757989689,
+                -22.350809030077734
+              ],
+              [
+                177.3837711217285,
+                -22.262999911106977
+              ],
+              [
+                177.76771656988586,
+                -22.182712626824067
+              ],
+              [
+                178.15316416286223,
+                -22.109978121621886
+              ],
+              [
+                178.5399653411209,
+                -22.044824428894838
+              ],
+              [
+                178.92797102342527,
+                -21.98727666023417
+              ],
+              [
+                179.31703166429764,
+                -21.937356995749468
+              ],
+              [
+                179.70699731165737,
+                -21.895084675519957
+              ],
+              [
+                180.09771766461543,
+                -21.86047599217899
+              ],
+              [
+                180.48904213140358,
+                -21.833544284634517
+              ],
+              [
+                180.88081988741544,
+                -21.81429993292799
+              ],
+              [
+                181.27289993333753,
+                -21.802750354233698
+              ],
+              [
+                181.66513115334755,
+                -21.798900000000007
+              ],
+              [
+                181.6685,
+                -21.798900000000003
+              ]
+            ],
+            "straightLengthMicrons": 39.06472376614309,
+            "toleranceMicrons": 0.001,
+            "widthEndMicrons": null,
+            "widthMicrons": 0.5
+          },
+          "semanticRoute": {
+            "endpoints": [
+              {
+                "coordinateFrame": "parentCell",
+                "instanceID": "lai_549952b5aed56c85fc1db01f",
+                "kind": "instancePort",
+                "parentCell": "splitter_tree",
+                "portName": "o2",
+                "portType": "optical",
+                "positionMicrons": [
+                  131.6685,
+                  -36.7989
+                ]
+              },
+              {
+                "coordinateFrame": "parentCell",
+                "instanceID": "lai_5dcff159bfdce7c7dee2f9b3",
+                "kind": "instancePort",
+                "parentCell": "splitter_tree",
+                "portName": "i1",
+                "portType": "optical",
+                "positionMicrons": [
+                  181.6685,
+                  -21.798900000000003
+                ]
+              }
+            ],
+            "groupId": "lra_0d8264ad6d74922b9e57c24e",
+            "profileName": "strip",
+            "role": "primary-centerline-section",
+            "routeKind": "route",
+            "sectionIndex": 0,
+            "selectable": false,
+            "strokeIndex": 0
+          },
+          "shapeIds": [
+            "lms_80c6b6e6fae3d026e31574b8"
+          ],
+          "shapes": [
+            {
+              "emissionIndex": 0,
+              "id": "lms_80c6b6e6fae3d026e31574b8",
+              "kind": "polygon"
+            }
+          ],
+          "sourceLocation": {
+            "file": "Sketch/splitter_tree.py",
+            "function": "<module>",
+            "line": 34
+          }
+        },
+        {
+          "elementIndex": 11,
+          "id": "lai_f898ee387ff1407a85842947fb6dab3b",
+          "kind": "flexroute",
+          "layer": {
+            "datatype": 0,
+            "layer": 1
+          },
+          "route": {
+            "authoredCenterlineMicrons": [
+              [
+                131.6685,
+                35.2011
+              ],
+              [
+                135.0373466524513,
+                35.2011
+              ],
+              [
+                178.29965334754868,
+                20.201099999999997
+              ],
+              [
+                181.6685,
+                20.201099999999997
+              ]
+            ],
+            "bendDecompositionConfidence": "high",
+            "bendDecompositionMethod": "analytic-circular-tangent-trims-with-rendered-residual",
+            "bendLengthMicrons": 13.336504016648952,
+            "bendP": 0.5,
+            "bendType": "circular",
+            "declaredBendRadiusMicrons": 20.0,
+            "lengthMethod": "gdstk-rendered-spine",
+            "lengthMicrons": 52.40122778279204,
+            "maximumRealizedBendRadiusMicrons": 19.98,
+            "minimumRealizedBendRadiusMicrons": 19.98,
+            "offsetMicrons": 0.0,
+            "realizedBendRadiusMethod": "constant-circular-rendered-centerline-radius",
+            "renderedCenterlineMicrons": [
+              [
+                131.6685,
+                35.2011
+              ],
+              [
+                131.67186884665244,
+                35.2011
+              ],
+              [
+                132.0641000666625,
+                35.197249645766306
+              ],
+              [
+                132.45618011258458,
+                35.18570006707201
+              ],
+              [
+                132.8479578685964,
+                35.16645571536549
+              ],
+              [
+                133.23928233538456,
+                35.13952400782101
+              ],
+              [
+                133.63000268834264,
+                35.10491532448005
+              ],
+              [
+                134.01996833570237,
+                35.06264300425053
+              ],
+              [
+                134.40902897657472,
+                35.012723339765834
+              ],
+              [
+                134.79703465887908,
+                34.955175571105165
+              ],
+              [
+                135.18383583713776,
+                34.89002187837812
+              ],
+              [
+                135.56928343011413,
+                34.81728737317594
+              ],
+              [
+                135.9532288782715,
+                34.737000088893026
+              ],
+              [
+                136.3355242010311,
+                34.64919096992227
+              ],
+              [
+                136.71602205380688,
+                34.55389385972843
+              ],
+              [
+                137.0945757847952,
+                34.45114548780418
+              ],
+              [
+                137.47103949149755,
+                34.34098545551376
+              ],
+              [
+                137.8452680769542,
+                34.22345622082982
+              ],
+              [
+                138.21711730566784,
+                34.098603081969195
+              ],
+              [
+                175.11988269433215,
+                21.303596918030802
+              ],
+              [
+                175.4917319230458,
+                21.178743779170183
+              ],
+              [
+                175.86596050850244,
+                21.061214544486237
+              ],
+              [
+                176.24242421520478,
+                20.951054512195814
+              ],
+              [
+                176.6209779461931,
+                20.84830614027156
+              ],
+              [
+                177.0014757989689,
+                20.753009030077727
+              ],
+              [
+                177.3837711217285,
+                20.66519991110697
+              ],
+              [
+                177.76771656988586,
+                20.58491262682406
+              ],
+              [
+                178.15316416286223,
+                20.51217812162188
+              ],
+              [
+                178.5399653411209,
+                20.44702442889483
+              ],
+              [
+                178.92797102342527,
+                20.389476660234163
+              ],
+              [
+                179.31703166429764,
+                20.33955699574946
+              ],
+              [
+                179.70699731165737,
+                20.29728467551995
+              ],
+              [
+                180.09771766461543,
+                20.262675992178984
+              ],
+              [
+                180.48904213140358,
+                20.23574428463451
+              ],
+              [
+                180.88081988741544,
+                20.216499932927984
+              ],
+              [
+                181.27289993333753,
+                20.20495035423369
+              ],
+              [
+                181.66513115334755,
+                20.2011
+              ],
+              [
+                181.6685,
+                20.201099999999997
+              ]
+            ],
+            "straightLengthMicrons": 39.06472376614309,
+            "toleranceMicrons": 0.001,
+            "widthEndMicrons": null,
+            "widthMicrons": 0.5
+          },
+          "semanticRoute": {
+            "endpoints": [
+              {
+                "coordinateFrame": "parentCell",
+                "instanceID": "lai_398a8f006ca9715ceaa403e4",
+                "kind": "instancePort",
+                "parentCell": "splitter_tree",
+                "portName": "o1",
+                "portType": "optical",
+                "positionMicrons": [
+                  131.6685,
+                  35.2011
+                ]
+              },
+              {
+                "coordinateFrame": "parentCell",
+                "instanceID": "lai_2e556e9322866f8547b1b4cd",
+                "kind": "instancePort",
+                "parentCell": "splitter_tree",
+                "portName": "i1",
+                "portType": "optical",
+                "positionMicrons": [
+                  181.6685,
+                  20.201099999999997
+                ]
+              }
+            ],
+            "groupId": "lra_888251ef68869a279d1b4351",
+            "profileName": "strip",
+            "role": "primary-centerline-section",
+            "routeKind": "route",
+            "sectionIndex": 0,
+            "selectable": false,
+            "strokeIndex": 0
+          },
+          "shapeIds": [
+            "lms_53cc8f7cf620647b3dbc426c"
+          ],
+          "shapes": [
+            {
+              "emissionIndex": 0,
+              "id": "lms_53cc8f7cf620647b3dbc426c",
+              "kind": "polygon"
+            }
+          ],
+          "sourceLocation": {
+            "file": "Sketch/splitter_tree.py",
+            "function": "<module>",
+            "line": 35
+          }
+        },
+        {
+          "elementIndex": 12,
+          "id": "lai_243a744f7d644257951ae30e0445412c",
+          "kind": "flexroute",
+          "layer": {
+            "datatype": 0,
+            "layer": 1
+          },
+          "route": {
+            "authoredCenterlineMicrons": [
+              [
+                131.6685,
+                38.2011
+              ],
+              [
+                135.0373466524513,
+                38.2011
+              ],
+              [
+                178.29965334754868,
+                53.2011
+              ],
+              [
+                181.6685,
+                53.2011
+              ]
+            ],
+            "bendDecompositionConfidence": "high",
+            "bendDecompositionMethod": "analytic-circular-tangent-trims-with-rendered-residual",
+            "bendLengthMicrons": 13.336504016648952,
+            "bendP": 0.5,
+            "bendType": "circular",
+            "declaredBendRadiusMicrons": 20.0,
+            "lengthMethod": "gdstk-rendered-spine",
+            "lengthMicrons": 52.40122778279204,
+            "maximumRealizedBendRadiusMicrons": 19.98,
+            "minimumRealizedBendRadiusMicrons": 19.98,
+            "offsetMicrons": 0.0,
+            "realizedBendRadiusMethod": "constant-circular-rendered-centerline-radius",
+            "renderedCenterlineMicrons": [
+              [
+                131.6685,
+                38.2011
+              ],
+              [
+                131.67186884665244,
+                38.2011
+              ],
+              [
+                132.0641000666625,
+                38.20495035423369
+              ],
+              [
+                132.45618011258458,
+                38.21649993292799
+              ],
+              [
+                132.8479578685964,
+                38.23574428463451
+              ],
+              [
+                133.23928233538456,
+                38.262675992178984
+              ],
+              [
+                133.63000268834264,
+                38.29728467551995
+              ],
+              [
+                134.01996833570237,
+                38.33955699574946
+              ],
+              [
+                134.40902897657472,
+                38.389476660234166
+              ],
+              [
+                134.79703465887908,
+                38.447024428894835
+              ],
+              [
+                135.18383583713776,
+                38.51217812162188
+              ],
+              [
+                135.56928343011413,
+                38.584912626824064
+              ],
+              [
+                135.9532288782715,
+                38.66519991110697
+              ],
+              [
+                136.3355242010311,
+                38.75300903007772
+              ],
+              [
+                136.71602205380688,
+                38.84830614027156
+              ],
+              [
+                137.0945757847952,
+                38.95105451219581
+              ],
+              [
+                137.47103949149755,
+                39.06121454448623
+              ],
+              [
+                137.8452680769542,
+                39.17874377917018
+              ],
+              [
+                138.21711730566784,
+                39.303596918030806
+              ],
+              [
+                175.11988269433215,
+                52.09860308196919
+              ],
+              [
+                175.4917319230458,
+                52.22345622082981
+              ],
+              [
+                175.86596050850244,
+                52.34098545551376
+              ],
+              [
+                176.24242421520478,
+                52.45114548780418
+              ],
+              [
+                176.6209779461931,
+                52.55389385972843
+              ],
+              [
+                177.0014757989689,
+                52.649190969922266
+              ],
+              [
+                177.3837711217285,
+                52.737000088893026
+              ],
+              [
+                177.76771656988586,
+                52.81728737317593
+              ],
+              [
+                178.15316416286223,
+                52.890021878378114
+              ],
+              [
+                178.5399653411209,
+                52.95517557110516
+              ],
+              [
+                178.92797102342527,
+                53.01272333976583
+              ],
+              [
+                179.31703166429764,
+                53.06264300425053
+              ],
+              [
+                179.70699731165737,
+                53.10491532448005
+              ],
+              [
+                180.09771766461543,
+                53.13952400782101
+              ],
+              [
+                180.48904213140358,
+                53.16645571536549
+              ],
+              [
+                180.88081988741544,
+                53.185700067072005
+              ],
+              [
+                181.27289993333753,
+                53.197249645766306
+              ],
+              [
+                181.66513115334755,
+                53.2011
+              ],
+              [
+                181.6685,
+                53.2011
+              ]
+            ],
+            "straightLengthMicrons": 39.06472376614309,
+            "toleranceMicrons": 0.001,
+            "widthEndMicrons": null,
+            "widthMicrons": 0.5
+          },
+          "semanticRoute": {
+            "endpoints": [
+              {
+                "coordinateFrame": "parentCell",
+                "instanceID": "lai_398a8f006ca9715ceaa403e4",
+                "kind": "instancePort",
+                "parentCell": "splitter_tree",
+                "portName": "o2",
+                "portType": "optical",
+                "positionMicrons": [
+                  131.6685,
+                  38.2011
+                ]
+              },
+              {
+                "coordinateFrame": "parentCell",
+                "instanceID": "lai_eb70364f92be1067cc6b2b52",
+                "kind": "instancePort",
+                "parentCell": "splitter_tree",
+                "portName": "i1",
+                "portType": "optical",
+                "positionMicrons": [
+                  181.6685,
+                  53.2011
+                ]
+              }
+            ],
+            "groupId": "lra_bbde36097775fc025e561b66",
+            "profileName": "strip",
+            "role": "primary-centerline-section",
+            "routeKind": "route",
+            "sectionIndex": 0,
+            "selectable": false,
+            "strokeIndex": 0
+          },
+          "shapeIds": [
+            "lms_e5a2dedd29afc11d3cbbdf2e"
+          ],
+          "shapes": [
+            {
+              "emissionIndex": 0,
+              "id": "lms_e5a2dedd29afc11d3cbbdf2e",
+              "kind": "polygon"
+            }
+          ],
+          "sourceLocation": {
+            "file": "Sketch/splitter_tree.py",
+            "function": "<module>",
+            "line": 36
+          }
+        }
+      ],
+      "ports": [],
+      "routes": [
+        {
+          "auxiliaryObjects": [],
+          "endpoints": [
+            {
+              "coordinateFrame": "parentCell",
+              "instanceID": "lai_57efe60681c398113a5ebf22",
+              "kind": "instancePort",
+              "parentCell": "splitter_tree",
+              "portName": "o2",
+              "portType": "optical",
+              "positionMicrons": [
+                41.6685,
+                0.7011
+              ]
+            },
+            {
+              "coordinateFrame": "parentCell",
+              "instanceID": "lai_398a8f006ca9715ceaa403e4",
+              "kind": "instancePort",
+              "parentCell": "splitter_tree",
+              "portName": "i1",
+              "portType": "optical",
+              "positionMicrons": [
+                91.6685,
+                36.7011
+              ]
+            }
+          ],
+          "id": "lra_8ad5f4e54604e8175a6765ea",
+          "kind": "route",
+          "objectIds": [
+            "lai_99d87888697c47739db17c113d371585"
+          ],
+          "primaryCenterline": {
+            "bendDecompositionConfidence": "high",
+            "bendDecompositionMethod": "sum-section-decompositions",
+            "bendLengthMicrons": 33.6949399478565,
+            "coverage": "complete",
+            "declaredBendRadiiMicrons": [
+              20.0
+            ],
+            "declaredBendRadiusMicrons": 20.0,
+            "lengthMethod": "sum-rendered-primary-sections",
+            "lengthMicrons": 63.99631277251626,
+            "maximumRealizedBendRadiusMicrons": 19.98,
+            "minimumRealizedBendRadiusMicrons": 19.98,
+            "realizedBendRadiusMethod": "aggregate-section-realized-radii",
+            "role": "primary",
+            "sectionCount": 1,
+            "sections": [
+              {
+                "authoredCenterlineMicrons": [
+                  [
+                    41.6685,
+                    0.7011
+                  ],
+                  [
+                    50.63873095416223,
+                    0.7011
+                  ],
+                  [
+                    82.69826904583778,
+                    36.7011
+                  ],
+                  [
+                    91.6685,
+                    36.7011
+                  ]
+                ],
+                "bendDecompositionConfidence": "high",
+                "bendDecompositionMethod": "analytic-circular-tangent-trims-with-rendered-residual",
+                "bendLengthMicrons": 33.6949399478565,
+                "bendP": 0.5,
+                "bendType": "circular",
+                "declaredBendRadiusMicrons": 20.0,
+                "lengthMethod": "gdstk-rendered-spine",
+                "lengthMicrons": 63.99631277251626,
+                "maximumRealizedBendRadiusMicrons": 19.98,
+                "minimumRealizedBendRadiusMicrons": 19.98,
+                "objectId": "lai_99d87888697c47739db17c113d371585",
+                "offsetMicrons": 0.0,
+                "physicalRole": "primary-centerline-section",
+                "realizedBendRadiusMethod": "constant-circular-rendered-centerline-radius",
+                "renderedCenterlineMicrons": [
+                  [
+                    41.6685,
+                    0.7011
+                  ],
+                  [
+                    41.677470230954164,
+                    0.7011000000000003
+                  ],
+                  [
+                    42.07858025750375,
+                    0.7051266633487572
+                  ],
+                  [
+                    42.47952860887389,
+                    0.7172050303702306
+                  ],
+                  [
+                    42.88015367505143,
+                    0.7373302326442221
+                  ],
+                  [
+                    43.28029397632963,
+                    0.7654941583174377
+                  ],
+                  [
+                    43.67978822839562,
+                    0.8016854553731392
+                  ],
+                  [
+                    44.0784754073392,
+                    0.8458895362067729
+                  ],
+                  [
+                    44.47619481455665,
+                    0.898088583505821
+                  ],
+                  [
+                    44.872786141523456,
+                    0.9582615574313778
+                  ],
+                  [
+                    45.268089534409704,
+                    1.0263842040986901
+                  ],
+                  [
+                    45.6619456585123,
+                    1.1024290653531494
+                  ],
+                  [
+                    46.05419576247795,
+                    1.1863654898378293
+                  ],
+                  [
+                    46.44468174229091,
+                    1.278159645348122
+                  ],
+                  [
+                    46.83324620499992,
+                    1.3777745324684396
+                  ],
+                  [
+                    47.21973253215847,
+                    1.4851699994855778
+                  ],
+                  [
+                    47.60398494295291,
+                    1.600302758572628
+                  ],
+                  [
+                    47.98584855699292,
+                    1.7231264032369644
+                  ],
+                  [
+                    48.365169456739096,
+                    1.8535914270253038
+                  ],
+                  [
+                    48.74179474954232,
+                    1.9916452434782315
+                  ],
+                  [
+                    49.1155726292702,
+                    2.1372322073261856
+                  ],
+                  [
+                    49.48635243749541,
+                    2.2902936369183813
+                  ],
+                  [
+                    49.85398472422155,
+                    2.4507678378755706
+                  ],
+                  [
+                    50.218321308121794,
+                    2.6185901279571766
+                  ],
+                  [
+                    50.57921533626632,
+                    2.793692863132705
+                  ],
+                  [
+                    50.9365213433142,
+                    2.976005464847006
+                  ],
+                  [
+                    51.290095310146015,
+                    3.16545444846831
+                  ],
+                  [
+                    51.6397947219136,
+                    3.3619634529076556
+                  ],
+                  [
+                    51.98547862548337,
+                    3.5654532713976756
+                  ],
+                  [
+                    52.32700768625024,
+                    3.7758418834184653
+                  ],
+                  [
+                    52.66424424429915,
+                    3.9930444877574978
+                  ],
+                  [
+                    52.99705236989154,
+                    4.216973536690446
+                  ],
+                  [
+                    53.32529791825449,
+                    4.447538771268949
+                  ],
+                  [
+                    53.64884858365036,
+                    4.684647257701261
+                  ],
+                  [
+                    53.96757395270521,
+                    4.928203424811002
+                  ],
+                  [
+                    54.28134555697439,
+                    5.178109102558993
+                  ],
+                  [
+                    54.59003692472428,
+                    5.434263561612571
+                  ],
+                  [
+                    54.8935236319092,
+                    5.696563553946524
+                  ],
+                  [
+                    55.191683352322855,
+                    5.964903354459199
+                  ],
+                  [
+                    55.484395906904375,
+                    6.239174803587062
+                  ],
+                  [
+                    55.77154331217875,
+                    6.519267350900497
+                  ],
+                  [
+                    56.05300982781239,
+                    6.805068099663318
+                  ],
+                  [
+                    56.328682003264525,
+                    7.096461852337981
+                  ],
+                  [
+                    56.59844872351562,
+                    7.39333115701818
+                  ],
+                  [
+                    76.73855127648437,
+                    30.00886884298182
+                  ],
+                  [
+                    77.00831799673547,
+                    30.305738147662012
+                  ],
+                  [
+                    77.2839901721876,
+                    30.597131900336677
+                  ],
+                  [
+                    77.56545668782125,
+                    30.882932649099494
+                  ],
+                  [
+                    77.85260409309562,
+                    31.16302519641293
+                  ],
+                  [
+                    78.14531664767713,
+                    31.437296645540794
+                  ],
+                  [
+                    78.4434763680908,
+                    31.705636446053468
+                  ],
+                  [
+                    78.74696307527572,
+                    31.967936438387422
+                  ],
+                  [
+                    79.05565444302562,
+                    32.224090897441
+                  ],
+                  [
+                    79.3694260472948,
+                    32.47399657518899
+                  ],
+                  [
+                    79.68815141634964,
+                    32.717552742298736
+                  ],
+                  [
+                    80.01170208174551,
+                    32.95466122873104
+                  ],
+                  [
+                    80.33994763010845,
+                    33.18522646330955
+                  ],
+                  [
+                    80.67275575570085,
+                    33.4091555122425
+                  ],
+                  [
+                    81.00999231374975,
+                    33.62635811658153
+                  ],
+                  [
+                    81.35152137451664,
+                    33.83674672860232
+                  ],
+                  [
+                    81.6972052780864,
+                    34.04023654709234
+                  ],
+                  [
+                    82.04690468985399,
+                    34.23674555153168
+                  ],
+                  [
+                    82.4004786566858,
+                    34.42619453515299
+                  ],
+                  [
+                    82.75778466373367,
+                    34.60850713686729
+                  ],
+                  [
+                    83.1186786918782,
+                    34.78360987204282
+                  ],
+                  [
+                    83.48301527577846,
+                    34.95143216212442
+                  ],
+                  [
+                    83.85064756250458,
+                    35.111906363081616
+                  ],
+                  [
+                    84.2214273707298,
+                    35.26496779267381
+                  ],
+                  [
+                    84.59520525045768,
+                    35.41055475652176
+                  ],
+                  [
+                    84.97183054326091,
+                    35.548608572974686
+                  ],
+                  [
+                    85.35115144300707,
+                    35.67907359676303
+                  ],
+                  [
+                    85.7330150570471,
+                    35.80189724142737
+                  ],
+                  [
+                    86.11726746784153,
+                    35.917030000514416
+                  ],
+                  [
+                    86.50375379500008,
+                    36.02442546753156
+                  ],
+                  [
+                    86.89231825770909,
+                    36.124040354651875
+                  ],
+                  [
+                    87.28280423752204,
+                    36.21583451016217
+                  ],
+                  [
+                    87.6750543414877,
+                    36.299770934646844
+                  ],
+                  [
+                    88.06891046559029,
+                    36.3758157959013
+                  ],
+                  [
+                    88.46421385847654,
+                    36.443938442568616
+                  ],
+                  [
+                    88.86080518544334,
+                    36.50411141649417
+                  ],
+                  [
+                    89.2585245926608,
+                    36.556310463793224
+                  ],
+                  [
+                    89.65721177160438,
+                    36.600514544626854
+                  ],
+                  [
+                    90.05670602367036,
+                    36.636705841682556
+                  ],
+                  [
+                    90.45684632494856,
+                    36.66486976735577
+                  ],
+                  [
+                    90.85747139112611,
+                    36.68499496962976
+                  ],
+                  [
+                    91.25841974249624,
+                    36.697073336651236
+                  ],
+                  [
+                    91.65952976904583,
+                    36.7011
+                  ],
+                  [
+                    91.6685,
+                    36.7011
+                  ]
+                ],
+                "role": "primary-centerline-section",
+                "sectionIndex": 0,
+                "shapeIds": [
+                  "lms_9dd804354d35953ad495d1fe"
+                ],
+                "straightLengthMicrons": 30.30137282465976,
+                "toleranceMicrons": 0.001,
+                "widthEndMicrons": null,
+                "widthMicrons": 0.5
+              }
+            ],
+            "straightLengthMicrons": 30.30137282465976
+          },
+          "primaryObjectIds": [
+            "lai_99d87888697c47739db17c113d371585"
+          ],
+          "profileName": "strip",
+          "profileStrokes": [],
+          "selectable": true,
+          "shapeIds": [
+            "lms_9dd804354d35953ad495d1fe"
+          ],
+          "sourceLocation": {
+            "file": "Sketch/splitter_tree.py",
+            "function": "<module>",
+            "line": 31
+          }
+        },
+        {
+          "auxiliaryObjects": [],
+          "endpoints": [
+            {
+              "coordinateFrame": "parentCell",
+              "instanceID": "lai_57efe60681c398113a5ebf22",
+              "kind": "instancePort",
+              "parentCell": "splitter_tree",
+              "portName": "o1",
+              "portType": "optical",
+              "positionMicrons": [
+                41.6685,
+                -2.2989
+              ]
+            },
+            {
+              "coordinateFrame": "parentCell",
+              "instanceID": "lai_549952b5aed56c85fc1db01f",
+              "kind": "instancePort",
+              "parentCell": "splitter_tree",
+              "portName": "i1",
+              "portType": "optical",
+              "positionMicrons": [
+                91.6685,
+                -38.2989
+              ]
+            }
+          ],
+          "id": "lra_42aabc1c495984960e301339",
+          "kind": "route",
+          "objectIds": [
+            "lai_a7ce2641521545f38e39935989d8b10d"
+          ],
+          "primaryCenterline": {
+            "bendDecompositionConfidence": "high",
+            "bendDecompositionMethod": "sum-section-decompositions",
+            "bendLengthMicrons": 33.69493994785651,
+            "coverage": "complete",
+            "declaredBendRadiiMicrons": [
+              20.0
+            ],
+            "declaredBendRadiusMicrons": 20.0,
+            "lengthMethod": "sum-rendered-primary-sections",
+            "lengthMicrons": 63.99631277251627,
+            "maximumRealizedBendRadiusMicrons": 19.98,
+            "minimumRealizedBendRadiusMicrons": 19.98,
+            "realizedBendRadiusMethod": "aggregate-section-realized-radii",
+            "role": "primary",
+            "sectionCount": 1,
+            "sections": [
+              {
+                "authoredCenterlineMicrons": [
+                  [
+                    41.6685,
+                    -2.2989
+                  ],
+                  [
+                    50.63873095416223,
+                    -2.2989
+                  ],
+                  [
+                    82.69826904583778,
+                    -38.2989
+                  ],
+                  [
+                    91.6685,
+                    -38.2989
+                  ]
+                ],
+                "bendDecompositionConfidence": "high",
+                "bendDecompositionMethod": "analytic-circular-tangent-trims-with-rendered-residual",
+                "bendLengthMicrons": 33.69493994785651,
+                "bendP": 0.5,
+                "bendType": "circular",
+                "declaredBendRadiusMicrons": 20.0,
+                "lengthMethod": "gdstk-rendered-spine",
+                "lengthMicrons": 63.99631277251627,
+                "maximumRealizedBendRadiusMicrons": 19.98,
+                "minimumRealizedBendRadiusMicrons": 19.98,
+                "objectId": "lai_a7ce2641521545f38e39935989d8b10d",
+                "offsetMicrons": 0.0,
+                "physicalRole": "primary-centerline-section",
+                "realizedBendRadiusMethod": "constant-circular-rendered-centerline-radius",
+                "renderedCenterlineMicrons": [
+                  [
+                    41.6685,
+                    -2.2989
+                  ],
+                  [
+                    41.677470230954164,
+                    -2.2988999999999997
+                  ],
+                  [
+                    42.07858025750375,
+                    -2.3029266633487566
+                  ],
+                  [
+                    42.47952860887389,
+                    -2.31500503037023
+                  ],
+                  [
+                    42.88015367505143,
+                    -2.3351302326442216
+                  ],
+                  [
+                    43.28029397632963,
+                    -2.363294158317437
+                  ],
+                  [
+                    43.67978822839562,
+                    -2.3994854553731386
+                  ],
+                  [
+                    44.0784754073392,
+                    -2.4436895362067723
+                  ],
+                  [
+                    44.47619481455665,
+                    -2.4958885835058204
+                  ],
+                  [
+                    44.872786141523456,
+                    -2.556061557431377
+                  ],
+                  [
+                    45.268089534409704,
+                    -2.6241842040986896
+                  ],
+                  [
+                    45.6619456585123,
+                    -2.700229065353149
+                  ],
+                  [
+                    46.05419576247795,
+                    -2.7841654898378287
+                  ],
+                  [
+                    46.44468174229091,
+                    -2.8759596453481215
+                  ],
+                  [
+                    46.83324620499992,
+                    -2.975574532468439
+                  ],
+                  [
+                    47.21973253215847,
+                    -3.0829699994855773
+                  ],
+                  [
+                    47.60398494295291,
+                    -3.1981027585726274
+                  ],
+                  [
+                    47.98584855699292,
+                    -3.320926403236964
+                  ],
+                  [
+                    48.365169456739096,
+                    -3.451391427025303
+                  ],
+                  [
+                    48.74179474954232,
+                    -3.589445243478231
+                  ],
+                  [
+                    49.1155726292702,
+                    -3.735032207326185
+                  ],
+                  [
+                    49.48635243749541,
+                    -3.8880936369183807
+                  ],
+                  [
+                    49.85398472422155,
+                    -4.04856783787557
+                  ],
+                  [
+                    50.218321308121794,
+                    -4.216390127957176
+                  ],
+                  [
+                    50.57921533626632,
+                    -4.391492863132704
+                  ],
+                  [
+                    50.9365213433142,
+                    -4.5738054648470055
+                  ],
+                  [
+                    51.290095310146015,
+                    -4.7632544484683095
+                  ],
+                  [
+                    51.6397947219136,
+                    -4.959763452907655
+                  ],
+                  [
+                    51.98547862548337,
+                    -5.163253271397675
+                  ],
+                  [
+                    52.32700768625024,
+                    -5.373641883418465
+                  ],
+                  [
+                    52.66424424429915,
+                    -5.590844487757497
+                  ],
+                  [
+                    52.99705236989154,
+                    -5.814773536690446
+                  ],
+                  [
+                    53.32529791825449,
+                    -6.045338771268948
+                  ],
+                  [
+                    53.64884858365036,
+                    -6.282447257701261
+                  ],
+                  [
+                    53.96757395270521,
+                    -6.526003424811002
+                  ],
+                  [
+                    54.28134555697439,
+                    -6.775909102558993
+                  ],
+                  [
+                    54.59003692472428,
+                    -7.032063561612571
+                  ],
+                  [
+                    54.8935236319092,
+                    -7.294363553946523
+                  ],
+                  [
+                    55.191683352322855,
+                    -7.562703354459199
+                  ],
+                  [
+                    55.484395906904375,
+                    -7.8369748035870614
+                  ],
+                  [
+                    55.77154331217875,
+                    -8.117067350900497
+                  ],
+                  [
+                    56.05300982781239,
+                    -8.402868099663317
+                  ],
+                  [
+                    56.328682003264525,
+                    -8.69426185233798
+                  ],
+                  [
+                    56.59844872351562,
+                    -8.991131157018179
+                  ],
+                  [
+                    76.73855127648437,
+                    -31.606668842981826
+                  ],
+                  [
+                    77.00831799673547,
+                    -31.90353814766202
+                  ],
+                  [
+                    77.2839901721876,
+                    -32.194931900336684
+                  ],
+                  [
+                    77.56545668782125,
+                    -32.4807326490995
+                  ],
+                  [
+                    77.85260409309562,
+                    -32.76082519641294
+                  ],
+                  [
+                    78.14531664767713,
+                    -33.035096645540804
+                  ],
+                  [
+                    78.4434763680908,
+                    -33.303436446053475
+                  ],
+                  [
+                    78.74696307527572,
+                    -33.56573643838743
+                  ],
+                  [
+                    79.05565444302562,
+                    -33.82189089744101
+                  ],
+                  [
+                    79.3694260472948,
+                    -34.071796575189
+                  ],
+                  [
+                    79.68815141634964,
+                    -34.31535274229874
+                  ],
+                  [
+                    80.01170208174551,
+                    -34.55246122873105
+                  ],
+                  [
+                    80.33994763010845,
+                    -34.783026463309554
+                  ],
+                  [
+                    80.67275575570085,
+                    -35.006955512242506
+                  ],
+                  [
+                    81.00999231374975,
+                    -35.224158116581535
+                  ],
+                  [
+                    81.35152137451664,
+                    -35.43454672860233
+                  ],
+                  [
+                    81.6972052780864,
+                    -35.63803654709235
+                  ],
+                  [
+                    82.04690468985399,
+                    -35.83454555153169
+                  ],
+                  [
+                    82.4004786566858,
+                    -36.023994535152994
+                  ],
+                  [
+                    82.75778466373367,
+                    -36.206307136867295
+                  ],
+                  [
+                    83.1186786918782,
+                    -36.38140987204282
+                  ],
+                  [
+                    83.48301527577846,
+                    -36.549232162124426
+                  ],
+                  [
+                    83.85064756250458,
+                    -36.70970636308162
+                  ],
+                  [
+                    84.2214273707298,
+                    -36.862767792673814
+                  ],
+                  [
+                    84.59520525045768,
+                    -37.00835475652177
+                  ],
+                  [
+                    84.97183054326091,
+                    -37.14640857297469
+                  ],
+                  [
+                    85.35115144300707,
+                    -37.27687359676304
+                  ],
+                  [
+                    85.7330150570471,
+                    -37.399697241427376
+                  ],
+                  [
+                    86.11726746784153,
+                    -37.51483000051442
+                  ],
+                  [
+                    86.50375379500008,
+                    -37.622225467531564
+                  ],
+                  [
+                    86.89231825770909,
+                    -37.72184035465188
+                  ],
+                  [
+                    87.28280423752204,
+                    -37.813634510162174
+                  ],
+                  [
+                    87.6750543414877,
+                    -37.89757093464685
+                  ],
+                  [
+                    88.06891046559029,
+                    -37.97361579590131
+                  ],
+                  [
+                    88.46421385847654,
+                    -38.04173844256862
+                  ],
+                  [
+                    88.86080518544334,
+                    -38.101911416494175
+                  ],
+                  [
+                    89.2585245926608,
+                    -38.15411046379323
+                  ],
+                  [
+                    89.65721177160438,
+                    -38.19831454462686
+                  ],
+                  [
+                    90.05670602367036,
+                    -38.23450584168256
+                  ],
+                  [
+                    90.45684632494856,
+                    -38.262669767355774
+                  ],
+                  [
+                    90.85747139112611,
+                    -38.28279496962977
+                  ],
+                  [
+                    91.25841974249624,
+                    -38.29487333665124
+                  ],
+                  [
+                    91.65952976904583,
+                    -38.2989
+                  ],
+                  [
+                    91.6685,
+                    -38.2989
+                  ]
+                ],
+                "role": "primary-centerline-section",
+                "sectionIndex": 0,
+                "shapeIds": [
+                  "lms_e11c176433054654de3a7c93"
+                ],
+                "straightLengthMicrons": 30.30137282465976,
+                "toleranceMicrons": 0.001,
+                "widthEndMicrons": null,
+                "widthMicrons": 0.5
+              }
+            ],
+            "straightLengthMicrons": 30.30137282465976
+          },
+          "primaryObjectIds": [
+            "lai_a7ce2641521545f38e39935989d8b10d"
+          ],
+          "profileName": "strip",
+          "profileStrokes": [],
+          "selectable": true,
+          "shapeIds": [
+            "lms_e11c176433054654de3a7c93"
+          ],
+          "sourceLocation": {
+            "file": "Sketch/splitter_tree.py",
+            "function": "<module>",
+            "line": 32
+          }
+        },
+        {
+          "auxiliaryObjects": [],
+          "endpoints": [
+            {
+              "coordinateFrame": "parentCell",
+              "instanceID": "lai_549952b5aed56c85fc1db01f",
+              "kind": "instancePort",
+              "parentCell": "splitter_tree",
+              "portName": "o1",
+              "portType": "optical",
+              "positionMicrons": [
+                131.6685,
+                -39.7989
+              ]
+            },
+            {
+              "coordinateFrame": "parentCell",
+              "instanceID": "lai_a76b98f614bafa678a43f65f",
+              "kind": "instancePort",
+              "parentCell": "splitter_tree",
+              "portName": "i1",
+              "portType": "optical",
+              "positionMicrons": [
+                181.6685,
+                -54.7989
+              ]
+            }
+          ],
+          "id": "lra_ab08e6efdf884ca494b4298c",
+          "kind": "route",
+          "objectIds": [
+            "lai_a4cdc3b2d6b846c58e69e48fd3d168da"
+          ],
+          "primaryCenterline": {
+            "bendDecompositionConfidence": "high",
+            "bendDecompositionMethod": "sum-section-decompositions",
+            "bendLengthMicrons": 13.336504016648952,
+            "coverage": "complete",
+            "declaredBendRadiiMicrons": [
+              20.0
+            ],
+            "declaredBendRadiusMicrons": 20.0,
+            "lengthMethod": "sum-rendered-primary-sections",
+            "lengthMicrons": 52.40122778279204,
+            "maximumRealizedBendRadiusMicrons": 19.98,
+            "minimumRealizedBendRadiusMicrons": 19.98,
+            "realizedBendRadiusMethod": "aggregate-section-realized-radii",
+            "role": "primary",
+            "sectionCount": 1,
+            "sections": [
+              {
+                "authoredCenterlineMicrons": [
+                  [
+                    131.6685,
+                    -39.7989
+                  ],
+                  [
+                    135.0373466524513,
+                    -39.7989
+                  ],
+                  [
+                    178.29965334754868,
+                    -54.7989
+                  ],
+                  [
+                    181.6685,
+                    -54.7989
+                  ]
+                ],
+                "bendDecompositionConfidence": "high",
+                "bendDecompositionMethod": "analytic-circular-tangent-trims-with-rendered-residual",
+                "bendLengthMicrons": 13.336504016648952,
+                "bendP": 0.5,
+                "bendType": "circular",
+                "declaredBendRadiusMicrons": 20.0,
+                "lengthMethod": "gdstk-rendered-spine",
+                "lengthMicrons": 52.40122778279204,
+                "maximumRealizedBendRadiusMicrons": 19.98,
+                "minimumRealizedBendRadiusMicrons": 19.98,
+                "objectId": "lai_a4cdc3b2d6b846c58e69e48fd3d168da",
+                "offsetMicrons": 0.0,
+                "physicalRole": "primary-centerline-section",
+                "realizedBendRadiusMethod": "constant-circular-rendered-centerline-radius",
+                "renderedCenterlineMicrons": [
+                  [
+                    131.6685,
+                    -39.7989
+                  ],
+                  [
+                    131.67186884665244,
+                    -39.7989
+                  ],
+                  [
+                    132.0641000666625,
+                    -39.802750354233694
+                  ],
+                  [
+                    132.45618011258458,
+                    -39.814299932927995
+                  ],
+                  [
+                    132.8479578685964,
+                    -39.83354428463451
+                  ],
+                  [
+                    133.23928233538456,
+                    -39.86047599217899
+                  ],
+                  [
+                    133.63000268834264,
+                    -39.89508467551995
+                  ],
+                  [
+                    134.01996833570237,
+                    -39.93735699574947
+                  ],
+                  [
+                    134.40902897657472,
+                    -39.98727666023417
+                  ],
+                  [
+                    134.79703465887908,
+                    -40.04482442889484
+                  ],
+                  [
+                    135.18383583713776,
+                    -40.109978121621886
+                  ],
+                  [
+                    135.56928343011413,
+                    -40.18271262682407
+                  ],
+                  [
+                    135.9532288782715,
+                    -40.262999911106974
+                  ],
+                  [
+                    136.3355242010311,
+                    -40.35080903007773
+                  ],
+                  [
+                    136.71602205380688,
+                    -40.44610614027157
+                  ],
+                  [
+                    137.0945757847952,
+                    -40.54885451219582
+                  ],
+                  [
+                    137.47103949149755,
+                    -40.65901454448624
+                  ],
+                  [
+                    137.8452680769542,
+                    -40.77654377917019
+                  ],
+                  [
+                    138.21711730566784,
+                    -40.90139691803081
+                  ],
+                  [
+                    175.11988269433215,
+                    -53.696403081969194
+                  ],
+                  [
+                    175.4917319230458,
+                    -53.82125622082982
+                  ],
+                  [
+                    175.86596050850244,
+                    -53.93878545551377
+                  ],
+                  [
+                    176.24242421520478,
+                    -54.04894548780419
+                  ],
+                  [
+                    176.6209779461931,
+                    -54.15169385972844
+                  ],
+                  [
+                    177.0014757989689,
+                    -54.24699096992227
+                  ],
+                  [
+                    177.3837711217285,
+                    -54.33480008889303
+                  ],
+                  [
+                    177.76771656988586,
+                    -54.415087373175936
+                  ],
+                  [
+                    178.15316416286223,
+                    -54.48782187837812
+                  ],
+                  [
+                    178.5399653411209,
+                    -54.552975571105165
+                  ],
+                  [
+                    178.92797102342527,
+                    -54.610523339765834
+                  ],
+                  [
+                    179.31703166429764,
+                    -54.66044300425054
+                  ],
+                  [
+                    179.70699731165737,
+                    -54.70271532448005
+                  ],
+                  [
+                    180.09771766461543,
+                    -54.737324007821016
+                  ],
+                  [
+                    180.48904213140358,
+                    -54.76425571536549
+                  ],
+                  [
+                    180.88081988741544,
+                    -54.78350006707201
+                  ],
+                  [
+                    181.27289993333753,
+                    -54.79504964576631
+                  ],
+                  [
+                    181.66513115334755,
+                    -54.7989
+                  ],
+                  [
+                    181.6685,
+                    -54.7989
+                  ]
+                ],
+                "role": "primary-centerline-section",
+                "sectionIndex": 0,
+                "shapeIds": [
+                  "lms_53e65608518ff21a8c5838c1"
+                ],
+                "straightLengthMicrons": 39.06472376614309,
+                "toleranceMicrons": 0.001,
+                "widthEndMicrons": null,
+                "widthMicrons": 0.5
+              }
+            ],
+            "straightLengthMicrons": 39.06472376614309
+          },
+          "primaryObjectIds": [
+            "lai_a4cdc3b2d6b846c58e69e48fd3d168da"
+          ],
+          "profileName": "strip",
+          "profileStrokes": [],
+          "selectable": true,
+          "shapeIds": [
+            "lms_53e65608518ff21a8c5838c1"
+          ],
+          "sourceLocation": {
+            "file": "Sketch/splitter_tree.py",
+            "function": "<module>",
+            "line": 33
+          }
+        },
+        {
+          "auxiliaryObjects": [],
+          "endpoints": [
+            {
+              "coordinateFrame": "parentCell",
+              "instanceID": "lai_549952b5aed56c85fc1db01f",
+              "kind": "instancePort",
+              "parentCell": "splitter_tree",
+              "portName": "o2",
+              "portType": "optical",
+              "positionMicrons": [
+                131.6685,
+                -36.7989
+              ]
+            },
+            {
+              "coordinateFrame": "parentCell",
+              "instanceID": "lai_5dcff159bfdce7c7dee2f9b3",
+              "kind": "instancePort",
+              "parentCell": "splitter_tree",
+              "portName": "i1",
+              "portType": "optical",
+              "positionMicrons": [
+                181.6685,
+                -21.798900000000003
+              ]
+            }
+          ],
+          "id": "lra_0d8264ad6d74922b9e57c24e",
+          "kind": "route",
+          "objectIds": [
+            "lai_0ccc97692aec4bd0ab67c50396c74156"
+          ],
+          "primaryCenterline": {
+            "bendDecompositionConfidence": "high",
+            "bendDecompositionMethod": "sum-section-decompositions",
+            "bendLengthMicrons": 13.336504016648952,
+            "coverage": "complete",
+            "declaredBendRadiiMicrons": [
+              20.0
+            ],
+            "declaredBendRadiusMicrons": 20.0,
+            "lengthMethod": "sum-rendered-primary-sections",
+            "lengthMicrons": 52.40122778279204,
+            "maximumRealizedBendRadiusMicrons": 19.98,
+            "minimumRealizedBendRadiusMicrons": 19.98,
+            "realizedBendRadiusMethod": "aggregate-section-realized-radii",
+            "role": "primary",
+            "sectionCount": 1,
+            "sections": [
+              {
+                "authoredCenterlineMicrons": [
+                  [
+                    131.6685,
+                    -36.7989
+                  ],
+                  [
+                    135.0373466524513,
+                    -36.7989
+                  ],
+                  [
+                    178.29965334754868,
+                    -21.798900000000003
+                  ],
+                  [
+                    181.6685,
+                    -21.798900000000003
+                  ]
+                ],
+                "bendDecompositionConfidence": "high",
+                "bendDecompositionMethod": "analytic-circular-tangent-trims-with-rendered-residual",
+                "bendLengthMicrons": 13.336504016648952,
+                "bendP": 0.5,
+                "bendType": "circular",
+                "declaredBendRadiusMicrons": 20.0,
+                "lengthMethod": "gdstk-rendered-spine",
+                "lengthMicrons": 52.40122778279204,
+                "maximumRealizedBendRadiusMicrons": 19.98,
+                "minimumRealizedBendRadiusMicrons": 19.98,
+                "objectId": "lai_0ccc97692aec4bd0ab67c50396c74156",
+                "offsetMicrons": 0.0,
+                "physicalRole": "primary-centerline-section",
+                "realizedBendRadiusMethod": "constant-circular-rendered-centerline-radius",
+                "renderedCenterlineMicrons": [
+                  [
+                    131.6685,
+                    -36.7989
+                  ],
+                  [
+                    131.67186884665244,
+                    -36.7989
+                  ],
+                  [
+                    132.0641000666625,
+                    -36.79504964576631
+                  ],
+                  [
+                    132.45618011258458,
+                    -36.78350006707202
+                  ],
+                  [
+                    132.8479578685964,
+                    -36.76425571536549
+                  ],
+                  [
+                    133.23928233538456,
+                    -36.737324007821016
+                  ],
+                  [
+                    133.63000268834264,
+                    -36.70271532448005
+                  ],
+                  [
+                    134.01996833570237,
+                    -36.66044300425054
+                  ],
+                  [
+                    134.40902897657472,
+                    -36.61052333976584
+                  ],
+                  [
+                    134.79703465887908,
+                    -36.55297557110517
+                  ],
+                  [
+                    135.18383583713776,
+                    -36.48782187837813
+                  ],
+                  [
+                    135.56928343011413,
+                    -36.41508737317594
+                  ],
+                  [
+                    135.9532288782715,
+                    -36.33480008889303
+                  ],
+                  [
+                    136.3355242010311,
+                    -36.24699096992228
+                  ],
+                  [
+                    136.71602205380688,
+                    -36.15169385972844
+                  ],
+                  [
+                    137.0945757847952,
+                    -36.04894548780419
+                  ],
+                  [
+                    137.47103949149755,
+                    -35.93878545551377
+                  ],
+                  [
+                    137.8452680769542,
+                    -35.821256220829824
+                  ],
+                  [
+                    138.21711730566784,
+                    -35.6964030819692
+                  ],
+                  [
+                    175.11988269433215,
+                    -22.90139691803081
+                  ],
+                  [
+                    175.4917319230458,
+                    -22.77654377917019
+                  ],
+                  [
+                    175.86596050850244,
+                    -22.659014544486244
+                  ],
+                  [
+                    176.24242421520478,
+                    -22.54885451219582
+                  ],
+                  [
+                    176.6209779461931,
+                    -22.446106140271567
+                  ],
+                  [
+                    177.0014757989689,
+                    -22.350809030077734
+                  ],
+                  [
+                    177.3837711217285,
+                    -22.262999911106977
+                  ],
+                  [
+                    177.76771656988586,
+                    -22.182712626824067
+                  ],
+                  [
+                    178.15316416286223,
+                    -22.109978121621886
+                  ],
+                  [
+                    178.5399653411209,
+                    -22.044824428894838
+                  ],
+                  [
+                    178.92797102342527,
+                    -21.98727666023417
+                  ],
+                  [
+                    179.31703166429764,
+                    -21.937356995749468
+                  ],
+                  [
+                    179.70699731165737,
+                    -21.895084675519957
+                  ],
+                  [
+                    180.09771766461543,
+                    -21.86047599217899
+                  ],
+                  [
+                    180.48904213140358,
+                    -21.833544284634517
+                  ],
+                  [
+                    180.88081988741544,
+                    -21.81429993292799
+                  ],
+                  [
+                    181.27289993333753,
+                    -21.802750354233698
+                  ],
+                  [
+                    181.66513115334755,
+                    -21.798900000000007
+                  ],
+                  [
+                    181.6685,
+                    -21.798900000000003
+                  ]
+                ],
+                "role": "primary-centerline-section",
+                "sectionIndex": 0,
+                "shapeIds": [
+                  "lms_80c6b6e6fae3d026e31574b8"
+                ],
+                "straightLengthMicrons": 39.06472376614309,
+                "toleranceMicrons": 0.001,
+                "widthEndMicrons": null,
+                "widthMicrons": 0.5
+              }
+            ],
+            "straightLengthMicrons": 39.06472376614309
+          },
+          "primaryObjectIds": [
+            "lai_0ccc97692aec4bd0ab67c50396c74156"
+          ],
+          "profileName": "strip",
+          "profileStrokes": [],
+          "selectable": true,
+          "shapeIds": [
+            "lms_80c6b6e6fae3d026e31574b8"
+          ],
+          "sourceLocation": {
+            "file": "Sketch/splitter_tree.py",
+            "function": "<module>",
+            "line": 34
+          }
+        },
+        {
+          "auxiliaryObjects": [],
+          "endpoints": [
+            {
+              "coordinateFrame": "parentCell",
+              "instanceID": "lai_398a8f006ca9715ceaa403e4",
+              "kind": "instancePort",
+              "parentCell": "splitter_tree",
+              "portName": "o1",
+              "portType": "optical",
+              "positionMicrons": [
+                131.6685,
+                35.2011
+              ]
+            },
+            {
+              "coordinateFrame": "parentCell",
+              "instanceID": "lai_2e556e9322866f8547b1b4cd",
+              "kind": "instancePort",
+              "parentCell": "splitter_tree",
+              "portName": "i1",
+              "portType": "optical",
+              "positionMicrons": [
+                181.6685,
+                20.201099999999997
+              ]
+            }
+          ],
+          "id": "lra_888251ef68869a279d1b4351",
+          "kind": "route",
+          "objectIds": [
+            "lai_f898ee387ff1407a85842947fb6dab3b"
+          ],
+          "primaryCenterline": {
+            "bendDecompositionConfidence": "high",
+            "bendDecompositionMethod": "sum-section-decompositions",
+            "bendLengthMicrons": 13.336504016648952,
+            "coverage": "complete",
+            "declaredBendRadiiMicrons": [
+              20.0
+            ],
+            "declaredBendRadiusMicrons": 20.0,
+            "lengthMethod": "sum-rendered-primary-sections",
+            "lengthMicrons": 52.40122778279204,
+            "maximumRealizedBendRadiusMicrons": 19.98,
+            "minimumRealizedBendRadiusMicrons": 19.98,
+            "realizedBendRadiusMethod": "aggregate-section-realized-radii",
+            "role": "primary",
+            "sectionCount": 1,
+            "sections": [
+              {
+                "authoredCenterlineMicrons": [
+                  [
+                    131.6685,
+                    35.2011
+                  ],
+                  [
+                    135.0373466524513,
+                    35.2011
+                  ],
+                  [
+                    178.29965334754868,
+                    20.201099999999997
+                  ],
+                  [
+                    181.6685,
+                    20.201099999999997
+                  ]
+                ],
+                "bendDecompositionConfidence": "high",
+                "bendDecompositionMethod": "analytic-circular-tangent-trims-with-rendered-residual",
+                "bendLengthMicrons": 13.336504016648952,
+                "bendP": 0.5,
+                "bendType": "circular",
+                "declaredBendRadiusMicrons": 20.0,
+                "lengthMethod": "gdstk-rendered-spine",
+                "lengthMicrons": 52.40122778279204,
+                "maximumRealizedBendRadiusMicrons": 19.98,
+                "minimumRealizedBendRadiusMicrons": 19.98,
+                "objectId": "lai_f898ee387ff1407a85842947fb6dab3b",
+                "offsetMicrons": 0.0,
+                "physicalRole": "primary-centerline-section",
+                "realizedBendRadiusMethod": "constant-circular-rendered-centerline-radius",
+                "renderedCenterlineMicrons": [
+                  [
+                    131.6685,
+                    35.2011
+                  ],
+                  [
+                    131.67186884665244,
+                    35.2011
+                  ],
+                  [
+                    132.0641000666625,
+                    35.197249645766306
+                  ],
+                  [
+                    132.45618011258458,
+                    35.18570006707201
+                  ],
+                  [
+                    132.8479578685964,
+                    35.16645571536549
+                  ],
+                  [
+                    133.23928233538456,
+                    35.13952400782101
+                  ],
+                  [
+                    133.63000268834264,
+                    35.10491532448005
+                  ],
+                  [
+                    134.01996833570237,
+                    35.06264300425053
+                  ],
+                  [
+                    134.40902897657472,
+                    35.012723339765834
+                  ],
+                  [
+                    134.79703465887908,
+                    34.955175571105165
+                  ],
+                  [
+                    135.18383583713776,
+                    34.89002187837812
+                  ],
+                  [
+                    135.56928343011413,
+                    34.81728737317594
+                  ],
+                  [
+                    135.9532288782715,
+                    34.737000088893026
+                  ],
+                  [
+                    136.3355242010311,
+                    34.64919096992227
+                  ],
+                  [
+                    136.71602205380688,
+                    34.55389385972843
+                  ],
+                  [
+                    137.0945757847952,
+                    34.45114548780418
+                  ],
+                  [
+                    137.47103949149755,
+                    34.34098545551376
+                  ],
+                  [
+                    137.8452680769542,
+                    34.22345622082982
+                  ],
+                  [
+                    138.21711730566784,
+                    34.098603081969195
+                  ],
+                  [
+                    175.11988269433215,
+                    21.303596918030802
+                  ],
+                  [
+                    175.4917319230458,
+                    21.178743779170183
+                  ],
+                  [
+                    175.86596050850244,
+                    21.061214544486237
+                  ],
+                  [
+                    176.24242421520478,
+                    20.951054512195814
+                  ],
+                  [
+                    176.6209779461931,
+                    20.84830614027156
+                  ],
+                  [
+                    177.0014757989689,
+                    20.753009030077727
+                  ],
+                  [
+                    177.3837711217285,
+                    20.66519991110697
+                  ],
+                  [
+                    177.76771656988586,
+                    20.58491262682406
+                  ],
+                  [
+                    178.15316416286223,
+                    20.51217812162188
+                  ],
+                  [
+                    178.5399653411209,
+                    20.44702442889483
+                  ],
+                  [
+                    178.92797102342527,
+                    20.389476660234163
+                  ],
+                  [
+                    179.31703166429764,
+                    20.33955699574946
+                  ],
+                  [
+                    179.70699731165737,
+                    20.29728467551995
+                  ],
+                  [
+                    180.09771766461543,
+                    20.262675992178984
+                  ],
+                  [
+                    180.48904213140358,
+                    20.23574428463451
+                  ],
+                  [
+                    180.88081988741544,
+                    20.216499932927984
+                  ],
+                  [
+                    181.27289993333753,
+                    20.20495035423369
+                  ],
+                  [
+                    181.66513115334755,
+                    20.2011
+                  ],
+                  [
+                    181.6685,
+                    20.201099999999997
+                  ]
+                ],
+                "role": "primary-centerline-section",
+                "sectionIndex": 0,
+                "shapeIds": [
+                  "lms_53cc8f7cf620647b3dbc426c"
+                ],
+                "straightLengthMicrons": 39.06472376614309,
+                "toleranceMicrons": 0.001,
+                "widthEndMicrons": null,
+                "widthMicrons": 0.5
+              }
+            ],
+            "straightLengthMicrons": 39.06472376614309
+          },
+          "primaryObjectIds": [
+            "lai_f898ee387ff1407a85842947fb6dab3b"
+          ],
+          "profileName": "strip",
+          "profileStrokes": [],
+          "selectable": true,
+          "shapeIds": [
+            "lms_53cc8f7cf620647b3dbc426c"
+          ],
+          "sourceLocation": {
+            "file": "Sketch/splitter_tree.py",
+            "function": "<module>",
+            "line": 35
+          }
+        },
+        {
+          "auxiliaryObjects": [],
+          "endpoints": [
+            {
+              "coordinateFrame": "parentCell",
+              "instanceID": "lai_398a8f006ca9715ceaa403e4",
+              "kind": "instancePort",
+              "parentCell": "splitter_tree",
+              "portName": "o2",
+              "portType": "optical",
+              "positionMicrons": [
+                131.6685,
+                38.2011
+              ]
+            },
+            {
+              "coordinateFrame": "parentCell",
+              "instanceID": "lai_eb70364f92be1067cc6b2b52",
+              "kind": "instancePort",
+              "parentCell": "splitter_tree",
+              "portName": "i1",
+              "portType": "optical",
+              "positionMicrons": [
+                181.6685,
+                53.2011
+              ]
+            }
+          ],
+          "id": "lra_bbde36097775fc025e561b66",
+          "kind": "route",
+          "objectIds": [
+            "lai_243a744f7d644257951ae30e0445412c"
+          ],
+          "primaryCenterline": {
+            "bendDecompositionConfidence": "high",
+            "bendDecompositionMethod": "sum-section-decompositions",
+            "bendLengthMicrons": 13.336504016648952,
+            "coverage": "complete",
+            "declaredBendRadiiMicrons": [
+              20.0
+            ],
+            "declaredBendRadiusMicrons": 20.0,
+            "lengthMethod": "sum-rendered-primary-sections",
+            "lengthMicrons": 52.40122778279204,
+            "maximumRealizedBendRadiusMicrons": 19.98,
+            "minimumRealizedBendRadiusMicrons": 19.98,
+            "realizedBendRadiusMethod": "aggregate-section-realized-radii",
+            "role": "primary",
+            "sectionCount": 1,
+            "sections": [
+              {
+                "authoredCenterlineMicrons": [
+                  [
+                    131.6685,
+                    38.2011
+                  ],
+                  [
+                    135.0373466524513,
+                    38.2011
+                  ],
+                  [
+                    178.29965334754868,
+                    53.2011
+                  ],
+                  [
+                    181.6685,
+                    53.2011
+                  ]
+                ],
+                "bendDecompositionConfidence": "high",
+                "bendDecompositionMethod": "analytic-circular-tangent-trims-with-rendered-residual",
+                "bendLengthMicrons": 13.336504016648952,
+                "bendP": 0.5,
+                "bendType": "circular",
+                "declaredBendRadiusMicrons": 20.0,
+                "lengthMethod": "gdstk-rendered-spine",
+                "lengthMicrons": 52.40122778279204,
+                "maximumRealizedBendRadiusMicrons": 19.98,
+                "minimumRealizedBendRadiusMicrons": 19.98,
+                "objectId": "lai_243a744f7d644257951ae30e0445412c",
+                "offsetMicrons": 0.0,
+                "physicalRole": "primary-centerline-section",
+                "realizedBendRadiusMethod": "constant-circular-rendered-centerline-radius",
+                "renderedCenterlineMicrons": [
+                  [
+                    131.6685,
+                    38.2011
+                  ],
+                  [
+                    131.67186884665244,
+                    38.2011
+                  ],
+                  [
+                    132.0641000666625,
+                    38.20495035423369
+                  ],
+                  [
+                    132.45618011258458,
+                    38.21649993292799
+                  ],
+                  [
+                    132.8479578685964,
+                    38.23574428463451
+                  ],
+                  [
+                    133.23928233538456,
+                    38.262675992178984
+                  ],
+                  [
+                    133.63000268834264,
+                    38.29728467551995
+                  ],
+                  [
+                    134.01996833570237,
+                    38.33955699574946
+                  ],
+                  [
+                    134.40902897657472,
+                    38.389476660234166
+                  ],
+                  [
+                    134.79703465887908,
+                    38.447024428894835
+                  ],
+                  [
+                    135.18383583713776,
+                    38.51217812162188
+                  ],
+                  [
+                    135.56928343011413,
+                    38.584912626824064
+                  ],
+                  [
+                    135.9532288782715,
+                    38.66519991110697
+                  ],
+                  [
+                    136.3355242010311,
+                    38.75300903007772
+                  ],
+                  [
+                    136.71602205380688,
+                    38.84830614027156
+                  ],
+                  [
+                    137.0945757847952,
+                    38.95105451219581
+                  ],
+                  [
+                    137.47103949149755,
+                    39.06121454448623
+                  ],
+                  [
+                    137.8452680769542,
+                    39.17874377917018
+                  ],
+                  [
+                    138.21711730566784,
+                    39.303596918030806
+                  ],
+                  [
+                    175.11988269433215,
+                    52.09860308196919
+                  ],
+                  [
+                    175.4917319230458,
+                    52.22345622082981
+                  ],
+                  [
+                    175.86596050850244,
+                    52.34098545551376
+                  ],
+                  [
+                    176.24242421520478,
+                    52.45114548780418
+                  ],
+                  [
+                    176.6209779461931,
+                    52.55389385972843
+                  ],
+                  [
+                    177.0014757989689,
+                    52.649190969922266
+                  ],
+                  [
+                    177.3837711217285,
+                    52.737000088893026
+                  ],
+                  [
+                    177.76771656988586,
+                    52.81728737317593
+                  ],
+                  [
+                    178.15316416286223,
+                    52.890021878378114
+                  ],
+                  [
+                    178.5399653411209,
+                    52.95517557110516
+                  ],
+                  [
+                    178.92797102342527,
+                    53.01272333976583
+                  ],
+                  [
+                    179.31703166429764,
+                    53.06264300425053
+                  ],
+                  [
+                    179.70699731165737,
+                    53.10491532448005
+                  ],
+                  [
+                    180.09771766461543,
+                    53.13952400782101
+                  ],
+                  [
+                    180.48904213140358,
+                    53.16645571536549
+                  ],
+                  [
+                    180.88081988741544,
+                    53.185700067072005
+                  ],
+                  [
+                    181.27289993333753,
+                    53.197249645766306
+                  ],
+                  [
+                    181.66513115334755,
+                    53.2011
+                  ],
+                  [
+                    181.6685,
+                    53.2011
+                  ]
+                ],
+                "role": "primary-centerline-section",
+                "sectionIndex": 0,
+                "shapeIds": [
+                  "lms_e5a2dedd29afc11d3cbbdf2e"
+                ],
+                "straightLengthMicrons": 39.06472376614309,
+                "toleranceMicrons": 0.001,
+                "widthEndMicrons": null,
+                "widthMicrons": 0.5
+              }
+            ],
+            "straightLengthMicrons": 39.06472376614309
+          },
+          "primaryObjectIds": [
+            "lai_243a744f7d644257951ae30e0445412c"
+          ],
+          "profileName": "strip",
+          "profileStrokes": [],
+          "selectable": true,
+          "shapeIds": [
+            "lms_e5a2dedd29afc11d3cbbdf2e"
+          ],
+          "sourceLocation": {
+            "file": "Sketch/splitter_tree.py",
+            "function": "<module>",
+            "line": 36
+          }
+        }
+      ]
+    }
+  ],
+  "schema": "com.elyonsemi.lumicron.layout-metadata",
+  "schemaVersion": 2,
+  "shapeIdentity": {
+    "attribute": 126,
+    "strategy": "gds-property",
+    "valuePrefix": "LUMICRON_SHAPE_ID="
+  },
+  "sourceLayout": {
+    "byteCount": 7138,
+    "fileName": "splitter_tree.gds",
+    "format": "gdsii",
+    "hierarchyFlattened": false,
+    "precisionMeters": 1e-09,
+    "sha256": "b9771dd7eea8a53a301e1dd2d41aa3e0db9d935f8347f8f7e2d30b14276959b4",
+    "topCell": "splitter_tree",
+    "unitMeters": 1e-06
+  }
+}

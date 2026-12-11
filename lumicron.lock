@@ -1,5 +1,5 @@
 {
-  "environment_id": "lenv_df9db46a67fc096f93ad66b8a3fb701971e7684ad089be0d62c2d344d77e1e3f",
+  "environment_id": "lenv_93f39637e35451951a3c99f973c91ba3db9197e10847476f2340b06bc4d2337e",
   "packages": [
     {
       "capabilities": {
@@ -12,8 +12,11 @@
       "name": "Lumicron Demo PDK",
       "process": "lumicron.demo",
       "source": {
-        "locator": "../Software_Dev/Lumicron2p0/LumicronDemo/pdk",
-        "type": "path"
+        "locator": "https://github.com/Elyon-Semiconductor/LumicronDemoPDK.git",
+        "requested_ref": "main",
+        "revision": "00a985f4dbf72e4ceb10988ccc6b3f383ad155c4",
+        "subdir": "pdk",
+        "type": "git"
       },
       "version": "0.1.0"
     },
@@ -29,13 +32,16 @@
       "name": "Lumicron Demo Validation",
       "process": "lumicron.demo",
       "source": {
-        "locator": "../Software_Dev/Lumicron2p0/LumicronDemo/validation",
-        "type": "path"
+        "locator": "https://github.com/Elyon-Semiconductor/LumicronDemoPDK.git",
+        "requested_ref": "main",
+        "revision": "00a985f4dbf72e4ceb10988ccc6b3f383ad155c4",
+        "subdir": "validation",
+        "type": "git"
       },
       "version": "0.1.0"
     }
   ],
   "project_id": "9a9ba01f-34ad-41d3-80c7-e7a983310f25",
-  "requirements_digest": "2fafd2d00d0678b26ff23368e9d7ee9a029f6f53b113a7ad7147826032709c2d",
+  "requirements_digest": "5142a3cd9fd8395b071f2696998dec1e7347762721f0efe7f570db4ccfc30934",
   "schema": 1
 }
